@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Contact Wissal Aboulkheri, a Computer Science student at UIC Morocco and Epitech, for project collaborations, technology discussions and professional opportunities.">
+
+  <title>Contact Wissal Aboulkheri | Computer Science Portfolio</title>
+
+  <link rel="canonical" href="https://wissal-aboulkheri.vercel.app/contact.html">
+
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .contact-accent {
+      color: var(--accent, #b9a6f5);
+    }
+
+
+    .logo .profile-photo {
+      display: block;
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+      border: 2px solid #b9a6f5;
+      flex-shrink: 0;
+    }
+
+    .contact-intro {
+      padding: 80px 0 55px;
+    }
+
+    .contact-intro h1 {
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      line-height: 1.15;
+      margin: 15px 0 25px;
+    }
+
+    .contact-intro p {
+      max-width: 800px;
+      line-height: 1.8;
+    }
+
+    .contact-highlights {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 25px;
+    }
+
+    .contact-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 9px 15px;
+      background: var(--panel, transparent);
+      border: 1px solid var(--line, #41445d);
+      border-radius: 30px;
+      font-size: 0.88rem;
+    }
+
+    .highlight-dot {
+      width: 8px;
+      height: 8px;
+      background: #b9a6f5;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+  
+    .contact-main {
+      padding: 45px 0 80px;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 35px;
+      align-items: start;
+    }
+
+    .contact-details h2 {
+      margin: 12px 0 20px;
+    }
+
+    .contact-details > p {
+      line-height: 1.8;
+    }
+    .contact-cards {
+      display: grid;
+      gap: 17px;
+      margin-top: 30px;
+    }
+
+    .contact-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 21px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 15px;
+      background: var(--panel, transparent);
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .contact-card:hover {
+      transform: translateY(-3px);
+      border-color: #b9a6f5;
+    }
+
+    .contact-card-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 45px;
+      height: 45px;
+      min-width: 45px;
+      border-radius: 12px;
+      background: rgba(185, 166, 245, 0.12);
+      border: 1px solid rgba(185, 166, 245, 0.35);
+      color: #b9a6f5;
+      font-size: 1.2rem;
+    }
+
+    .contact-card-content {
+      min-width: 0;
+    }
+
+    .contact-card-content h3 {
+      font-size: 1rem;
+      margin: 0 0 7px;
+    }
+
+    .contact-card-content p {
+      color: var(--muted, inherit);
+      margin: 0 0 9px;
+      font-size: 0.88rem;
+      line-height: 1.65;
+    }
+
+    .contact-card-content a {
+      display: inline-block;
+      color: var(--accent, #b9a6f5);
+      font-size: 0.9rem;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+      text-decoration: none;
+    }
+
+    .contact-card-content a:hover {
+      text-decoration: underline;
+    }.contact-card-icon.education-logo {
+      width: 55px;
+      height: 55px;
+      min-width: 55px;
+      padding: 9px;
+      border: 1px solid rgba(185, 166, 245, 0.45);
+      border-radius: 14px;
+      background: rgba(185, 166, 245, 0.09);
+      box-sizing: border-box;
+    }
+
+    .education-logo svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+      stroke: #b9a6f5;
+    } #contact-form {
+      padding: 34px;
+      background: var(--panel, transparent);
+      border: 1px solid var(--line, #41445d);
+      border-radius: 19px;
+      box-shadow: 0 16px 45px rgba(0, 0, 0, 0.12);
+    }
+
+    .contact-form-heading {
+      margin-bottom: 25px;
+    }
+
+    .contact-form-heading h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin: 0 0 13px;
+    }
+
+    .contact-form-heading p {
+      color: var(--muted, inherit);
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 17px;
+    }
+
+    .form-field {
+      min-width: 0;
+      margin-bottom: 20px;
+    }
+
+    #contact-form label {
+      display: block;
+      color: var(--text, inherit);
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin: 0 0 9px;
+    }
+
+    #contact-form input,
+    #contact-form textarea {
+      width: 100%;
+      padding: 13px 15px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 10px;
+      color: var(--text, inherit);
+      background: var(--panel2, transparent);
+      font-family: inherit;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      outline: none;
+      box-sizing: border-box;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    #contact-form input:focus,
+    #contact-form textarea:focus {
+      border-color: #b9a6f5;
+      box-shadow: 0 0 0 3px rgba(185, 166, 245, 0.15);
+    }
+
+    #contact-form textarea {
+      display: block;
+      min-height: 160px;
+      resize: vertical;
+    }
+
+    .required-mark {
+      color: #b9a6f5;
+    }
+
+    .form-note {
+      color: var(--muted, inherit);
+      font-size: 0.83rem;
+      line-height: 1.7;
+      margin: 0 0 20px;
+    }
+
+    #contact-form .send-button {
+      width: 100%;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 20px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .spam-field {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+    }
+    .contact-extra {
+      margin-top: 55px;
+      padding: 30px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 16px;
+      background: var(--panel, transparent);
+    }
+
+    .contact-extra h3 {
+      margin: 0 0 15px;
+    }
+
+    .contact-extra p {
+      max-width: 850px;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    .contact-extra .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 23px;
+    }
+     @media (max-width: 850px) {
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 610px) {
+      .logo .profile-photo {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+      }
+
+      .contact-intro {
+        padding: 45px 0 35px;
+      }
+
+      .contact-main {
+        padding: 35px 0 60px;
+      }
+
+      .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      #contact-form {
+        padding: 23px;
+      }
+
+      .contact-card {
+        padding: 18px;
+      }
+
+      .contact-extra {
+        padding: 23px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .contact-card {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+
+<body id="top">
+   <header class="header">
+    <div class="container nav">
+
+      <a href="index.html" class="logo">
+        <img
+          src="./wissal-professional-photo-2.png"
+          alt="Wissal Aboulkheri"
+          class="profile-photo"
+          width="52"
+          height="52">
+
+        <span class="logo-text">
+          <strong>Wissal Aboulkheri</strong>
+          <small data-lang="en">Computer Science Student</small>
+          <small data-lang="fr" hidden>Étudiante en informatique</small>
+        </span>
+      </a>
+      <nav class="links" data-lang="en" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <nav class="links" data-lang="fr"
+           aria-label="Navigation principale" hidden>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="projects.html">Projets</a>
+        <a href="experience.html">Expérience</a>
+        <a href="skills.html">Compétences</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <select id="language" aria-label="Language / Langue">
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+
+        <button id="theme-toggle"
+                type="button"
+                aria-label="Switch dark and light mode">
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <main><section class="contact-intro">
+      <div class="container">
+        <div data-lang="en">
+          <p class="eyebrow">LET'S CONNECT</p>
+
+          <h1>
+            Have an idea?
+            <span class="contact-accent">Let's talk.</span>
+          </h1>
+
+          <p class="lead">
+            Whether it's an academic project,
+            a technology discussion, a collaboration
+            or a professional opportunity,
+            I'd be happy to hear from you.
+          </p>
+
+          <p>
+            I'm always interested in learning,
+            exchanging ideas and connecting with people
+            who share an interest in computer science
+            and technology.
+          </p>
+        </div>
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">RESTONS EN CONTACT</p>
+
+          <h1>
+            Une idée ?
+            <span class="contact-accent">Parlons-en.</span>
+          </h1>
+
+          <p class="lead">
+            Qu'il s'agisse d'un projet académique,
+            d'une discussion technique, d'une collaboration
+            ou d'une opportunité professionnelle,
+            je serais ravie d'échanger avec vous.
+          </p>
+
+          <p>
+            Je suis toujours intéressée par l'apprentissage,
+            le partage d'idées et les échanges avec
+            des personnes passionnées par l'informatique
+            et la technologie.
+          </p>
+        </div>
+        <div class="contact-highlights">
+
+          <span class="contact-highlight">
+            <span class="highlight-dot"></span>
+            <span data-lang="en">Computer Science Student</span>
+            <span data-lang="fr" hidden>Étudiante en informatique</span>
+          </span>
+
+          <span class="contact-highlight">
+            <span class="highlight-dot"></span>
+            <span data-lang="en">Projects &amp; Collaboration</span>
+            <span data-lang="fr" hidden>Projets et collaboration</span>
+          </span>
+
+          <span class="contact-highlight">
+            <span class="highlight-dot"></span>
+            <span data-lang="en">Technology &amp; Learning</span>
+            <span data-lang="fr" hidden>Technologie et apprentissage</span>
+          </span>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="contact-main">
+      <div class="container">
+
+        <div class="contact-layout">
+          <div class="contact-details">
+
+            <div data-lang="en">
+              <p class="eyebrow">01 / CONTACT INFORMATION</p>
+
+              <h2>
+                Get in <span class="contact-accent">touch.</span>
+              </h2>
+
+              <p>
+                You can contact me directly by email,
+                discover my work on GitHub
+                or send me a message using
+                the contact form.
+              </p>
+            </div>
+
+            <div data-lang="fr" hidden>
+              <p class="eyebrow">01 / COORDONNÉES</p>
+
+              <h2>
+                Contactez-<span class="contact-accent">moi.</span>
+              </h2>
+
+              <p>
+                Vous pouvez me contacter directement
+                par email, découvrir mes projets
+                sur GitHub ou utiliser
+                le formulaire de contact.
+              </p>
+            </div>
+
+            <div class="contact-cards">
+              <article class="contact-card">
+
+                <div class="contact-card-icon" aria-hidden="true">
+                  ✉
+                </div>
+
+                <div class="contact-card-content">
+                  <h3>Email</h3>
+
+                  <p data-lang="en">
+                    For messages, questions
+                    and professional opportunities.
+                  </p>
+
+                  <p data-lang="fr" hidden>
+                    Pour les messages, questions
+                    et opportunités professionnelles.
+                  </p>
+
+                  <a href="mailto:wissal.aboulkheri1010@gmail.com">
+                    wissal.aboulkheri1010@gmail.com
+                  </a>
+                </div>
+
+              </article>
+              <article class="contact-card">
+
+                <div class="contact-card-icon" aria-hidden="true">
+                  &lt;/&gt;
+                </div>
+
+                <div class="contact-card-content">
+                  <h3>GitHub</h3>
+
+                  <p data-lang="en">
+                    Explore my code, repositories
+                    and development projects.
+                  </p>
+
+                  <p data-lang="fr" hidden>
+                    Découvrez mon code, mes dépôts
+                    et mes projets de développement.
+                  </p>
+
+                  <a href="https://github.com/wissal456r"
+                     target="_blank"
+                     rel="noopener noreferrer">
+                    github.com/wissal456r ↗
+                  </a>
+                </div>
+
+              </article>
+              <article class="contact-card">
+
+                <div class="contact-card-icon education-logo"
+                     aria-hidden="true">
+
+                  <svg
+                    viewBox="0 0 48 48"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2.4">
+                    <path
+                      d="M4 17L24 8L44 17L24 26L4 17Z"
+                      fill="rgba(185,166,245,0.22)"/>
+                    <path d="M13 22V31C18 36 30 36 35 31V22"/>
+                    <path d="M44 17V31"/>
+
+                    <circle
+                      cx="44"
+                      cy="34"
+                      r="2"
+                      fill="#b9a6f5"
+                      stroke="none"/>
+
+                  </svg>
+
+                </div>
+
+                <div class="contact-card-content">
+
+                  <h3 data-lang="en">
+                    Education
+                  </h3>
+
+                  <h3 data-lang="fr" hidden>
+                    Formation
+                  </h3>
+
+                  <p data-lang="en">
+                    Computer Science studies
+                    and international academic experience.
+                  </p>
+
+                  <p data-lang="fr" hidden>
+                    Études en informatique
+                    et expérience académique internationale.
+                  </p>
+
+                  <strong>
+                    UIC Morocco · Epitech
+                  </strong>
+
+                </div>
+
+              </article>
+
+            </div>
+          </div>
+           <form
+            id="contact-form"
+            class="form"
+            action="https://formspree.io/f/xqpqlopp"
+            method="POST">
+            <div class="contact-form-heading">
+
+              <div data-lang="en">
+                <p class="eyebrow">02 / SEND A MESSAGE</p>
+
+                <h2>
+                  Write me a
+                  <span class="contact-accent">message.</span>
+                </h2>
+
+                <p>
+                  Fill in the form below
+                  to send me a message.
+                </p>
+              </div>
+
+              <div data-lang="fr" hidden>
+                <p class="eyebrow">02 / ENVOYER UN MESSAGE</p>
+
+                <h2>
+                  Envoyez-moi
+                  <span class="contact-accent">un message.</span>
+                </h2>
+
+                <p>
+                  Remplissez le formulaire ci-dessous
+                  pour me contacter.
+                </p>
+              </div>
+
+            </div>
+            <div class="form-row">
+
+              <div class="form-field">
+
+                <label for="contact-name">
+                  <span data-lang="en">Your name</span>
+                  <span data-lang="fr" hidden>Votre nom</span>
+                  <span class="required-mark">*</span>
+                </label>
+
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  maxlength="120"
+                  required>
+
+              </div>
+
+              <div class="form-field">
+
+                <label for="contact-email">
+                  <span data-lang="en">Your email</span>
+                  <span data-lang="fr" hidden>Votre adresse email</span>
+                  <span class="required-mark">*</span>
+                </label>
+
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  required>
+
+              </div>
+
+            </div>
+            <div class="form-field">
+
+              <label for="contact-subject">
+                <span data-lang="en">Subject</span>
+                <span data-lang="fr" hidden>Objet</span>
+                <span class="required-mark">*</span>
+              </label>
+
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                maxlength="180"
+                required>
+
+            </div>
+            <div class="form-field">
+
+              <label for="contact-message">
+                <span data-lang="en">Your message</span>
+                <span data-lang="fr" hidden>Votre message</span>
+                <span class="required-mark">*</span>
+              </label>
+
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="7"
+                maxlength="10000"
+                required></textarea>
+
+            </div>
+            <div class="spam-field" aria-hidden="true">
+
+              <label for="contact-company">
+                Leave this field empty
+              </label>
+
+              <input
+                id="contact-company"
+                type="text"
+                name="_gotcha"
+                tabindex="-1"
+                autocomplete="off">
+
+            </div>
+            <p class="form-note" data-lang="en">
+              Fields marked with * are required.
+              Your message will be processed through Formspree.
+            </p>
+
+            <p class="form-note" data-lang="fr" hidden>
+              Les champs marqués d'un * sont obligatoires.
+              Votre message sera traité par Formspree.
+            </p>
+            <button type="submit"
+                    class="btn primary send-button">
+
+              <span data-lang="en">
+                Send message →
+              </span>
+
+              <span data-lang="fr" hidden>
+                Envoyer le message →
+              </span>
+
+            </button>
+
+          </form>
+
+        </div>
+         <div class="contact-extra">
+
+          <div data-lang="en">
+
+            <p class="eyebrow">DISCOVER MY WORK</p>
+
+            <h3>
+              Want to know more before getting in touch?
+            </h3>
+
+            <p>
+              Feel free to explore my portfolio,
+              discover the projects I've worked on
+              and learn about my professional experiences
+              and technical skills.
+            </p>
+
+            <div class="actions">
+
+              <a href="projects.html" class="btn primary">
+                Explore my projects ↗
+              </a>
+
+              <a href="experience.html" class="btn secondary">
+                Professional experience ↗
+              </a>
+
+              <a href="skills.html" class="btn secondary">
+                My skills ↗
+              </a>
+
+            </div>
+          </div>
+
+
+          <div data-lang="fr" hidden>
+
+            <p class="eyebrow">DÉCOUVRIR MON TRAVAIL</p>
+
+            <h3>
+              Vous souhaitez en savoir plus
+              avant de me contacter ?
+            </h3>
+
+            <p>
+              N'hésitez pas à explorer mon portfolio,
+              découvrir les projets sur lesquels
+              j'ai travaillé et en apprendre davantage
+              sur mes expériences professionnelles
+              et mes compétences techniques.
+            </p>
+
+            <div class="actions">
+
+              <a href="projects.html" class="btn primary">
+                Découvrir mes projets ↗
+              </a>
+
+              <a href="experience.html" class="btn secondary">
+                Mes expériences ↗
+              </a>
+
+              <a href="skills.html" class="btn secondary">
+                Mes compétences ↗
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <small>
+        © 2026 Wissal Aboulkheri
+      </small>
+
+      <small data-lang="en">
+        Computer Science · UIC Morocco · Epitech
+      </small>
+
+      <small data-lang="fr" hidden>
+        Informatique · UIC Maroc · Epitech
+      </small>
+
+      <a href="https://github.com/wissal456r"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+    </div>
+  </footer>
+  <a href="#top"
+     class="back-to-top"
+     aria-label="Back to top">
+    ↑
+  </a>
+
+</body>
+</html>
+
+

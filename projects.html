@@ -1,0 +1,2278 @@
+
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Explore Wissal Aboulkheri's Computer Science projects, including C++ programming, UML software modeling, full-stack web development and collaborative projects at Epitech.">
+
+  <title>Computer Science Projects | Wissal Aboulkheri</title>
+
+  <link rel="canonical" href="https://wissal-aboulkheri.vercel.app/projects.html">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+
+
+    [hidden] {
+      display: none !important;
+    }
+    .logo .profile-photo {
+      display: block;
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+      border: 2px solid #b9a6f5;
+      flex-shrink: 0;
+    }
+    .projects-intro {
+      padding: 75px 0 45px;
+    }
+
+    .projects-intro h1 {
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      line-height: 1.15;
+      margin: 15px 0 22px;
+    }
+
+    .projects-intro p {
+      max-width: 800px;
+    }
+
+    .project-accent {
+      color: var(--accent, #b9a6f5);
+    }
+
+    .project-navigation {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 30px;
+    }
+    .projects-section {
+      padding: 65px 0;
+      scroll-margin-top: 110px;
+    }
+
+    .projects-section h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      margin: 12px 0 16px;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 25px;
+      margin-top: 32px;
+    }
+    .project-item {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      min-width: 0;
+      padding: 0;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 18px;
+      background: var(--panel, transparent);
+      scroll-margin-top: 110px;
+      transition: transform 0.3s ease,
+                  border-color 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+
+    .project-item:hover {
+      transform: translateY(-5px);
+      border-color: #b9a6f5;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+    }
+    .project-visual {
+      height: 185px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      overflow: hidden;
+      background: linear-gradient(
+        135deg,
+        #111827,
+        #252744,
+        #35304e
+      );
+      color: #d7ccff;
+      border-bottom: 1px solid rgba(185,166,245,0.2);
+    }
+
+    .project-visual::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(
+          rgba(185,166,245,0.06) 1px,
+          transparent 1px
+        ),
+        linear-gradient(
+          90deg,
+          rgba(185,166,245,0.06) 1px,
+          transparent 1px
+        );
+      background-size: 25px 25px;
+    }
+
+    .project-visual svg {
+      width: 75px;
+      height: 75px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      z-index: 1;
+    }
+
+    .visual-title {
+      position: relative;
+      font-family: monospace;
+      font-size: 0.85rem;
+      letter-spacing: 2px;
+      text-align: center;
+    }
+
+    .project-number {
+      position: absolute;
+      top: 16px;
+      left: 18px;
+      font-family: monospace;
+      font-size: 0.8rem;
+      color: #b9a6f5;
+    }
+    .project-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      flex: 1;
+    }
+
+    .project-body h3 {
+      font-size: 1.5rem;
+      line-height: 1.3;
+      margin: 0;
+    }
+
+    .project-body p {
+      line-height: 1.75;
+      margin: 0;
+    }
+
+    .project-category {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .category-label {
+      display: inline-block;
+      padding: 5px 11px;
+      border-radius: 30px;
+      border: 1px solid #b9a6f5;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+    .technology-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .technology-list span {
+      padding: 6px 11px;
+      border-radius: 7px;
+      border: 1px solid var(--line, #41445d);
+      background: var(--panel2, transparent);
+      font-size: 0.78rem;
+    }
+    .project-features h4 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+    }
+
+    .project-features ul {
+      padding-left: 20px;
+      margin: 0;
+    }
+
+    .project-features li {
+      margin-bottom: 7px;
+      line-height: 1.6;
+    }
+
+    .project-features li::marker {
+      color: #b9a6f5;
+    }
+    .project-learning {
+      padding: 17px;
+      border-left: 3px solid #b9a6f5;
+      border-radius: 0 10px 10px 0;
+      background: var(--panel2, transparent);
+    }
+
+    .project-learning h4 {
+      margin: 0 0 8px;
+      font-size: 0.95rem;
+    }
+
+    .project-learning p {
+      font-size: 0.9rem;
+    }
+    .github-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: auto;
+      padding-top: 12px;
+    }
+
+    .github-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 12px 17px;
+      border: 1px solid #b9a6f5;
+      border-radius: 9px;
+      color: inherit;
+      text-decoration: none;
+      font-size: 0.88rem;
+      font-weight: 700;
+      transition: all 0.25s ease;
+    }
+
+    .github-button:hover {
+      background: #b9a6f5;
+      color: #111827;
+      transform: translateY(-2px);
+    }
+
+    .github-button svg {
+      width: 19px;
+      height: 19px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+
+    .github-button.secondary-link {
+      border-color: var(--line, #41445d);
+    }
+    .github-profile-panel {
+      padding: 35px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 18px;
+      background: var(--panel, transparent);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 25px;
+    }
+
+    .github-profile-panel h2 {
+      margin: 8px 0 12px;
+    }
+
+    .github-profile-panel p {
+      max-width: 650px;
+    }
+    @media (max-width: 800px) {
+
+      .projects-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .projects-intro {
+        padding: 45px 0 30px;
+      }
+
+      .projects-section {
+        padding: 45px 0;
+      }
+
+    }
+
+    @media (max-width: 610px) {
+
+      .logo .profile-photo {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+      }
+
+      .project-body {
+        padding: 20px;
+      }
+
+      .github-button {
+        width: 100%;
+      }
+
+      .project-visual {
+        height: 155px;
+      }
+
+      .github-profile-panel {
+        padding: 23px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .project-item,
+      .github-button {
+        transition: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg"
+     aria-hidden="true"
+     style="position:absolute;width:0;height:0;overflow:hidden">
+
+  <symbol id="github-icon" viewBox="0 0 24 24">
+
+    <path d="M12 .5a11.5 11.5 0 0 0-3.637 22.41c.575.106.787-.25.787-.556 0-.274-.01-1.002-.016-1.968-3.203.696-3.88-1.543-3.88-1.543-.523-1.329-1.276-1.684-1.276-1.684-1.044-.714.08-.7.08-.7 1.155.081 1.762 1.186 1.762 1.186 1.026 1.76 2.691 1.251 3.347.957.104-.743.401-1.251.729-1.539-2.557-.291-5.247-1.278-5.247-5.693 0-1.258.449-2.286 1.185-3.091-.119-.29-.513-1.464.112-3.05 0 0 .966-.31 3.163 1.18a11.01 11.01 0 0 1 5.759 0c2.196-1.49 3.161-1.18 3.161-1.18.627 1.586.233 2.76.115 3.05.738.805 1.183 1.833 1.183 3.091 0 4.426-2.694 5.399-5.258 5.684.411.356.778 1.06.778 2.137 0 1.543-.014 2.787-.014 3.167 0 .309.207.67.793.555A11.501 11.501 0 0 0 12 .5Z"/>
+
+  </symbol>
+
+</svg>
+<header class="header">
+
+  <div class="container nav">
+
+    <a href="index.html" class="logo">
+
+      <img
+        src="./wissal-professional-photo-2.png"
+        alt="Wissal Aboulkheri"
+        class="profile-photo"
+        width="52"
+        height="52">
+
+      <span class="logo-text">
+
+        <strong>Wissal Aboulkheri</strong>
+
+        <small data-lang="en">
+          Computer Science Student
+        </small>
+
+        <small data-lang="fr" hidden>
+          Étudiante en informatique
+        </small>
+
+      </span>
+
+    </a>
+
+    <nav class="links"
+         data-lang="en"
+         aria-label="Main navigation">
+
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html" aria-current="page">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <nav class="links"
+         data-lang="fr"
+         aria-label="Navigation principale"
+         hidden>
+
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="projects.html" aria-current="page">Projets</a>
+      <a href="experience.html">Expérience</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="nav-controls">
+
+      <select id="language"
+              aria-label="Language / Langue">
+
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+
+      </select>
+
+      <button id="theme-toggle"
+              type="button"
+              aria-label="Switch dark and light mode">
+      </button>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<main>
+<section class="projects-intro">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">
+        MY PORTFOLIO / PROJECTS
+      </p>
+
+      <h1>
+        From curiosity
+        <span class="project-accent">
+          to creation.
+        </span>
+      </h1>
+
+      <p class="lead">
+        A collection of my academic, personal
+        and collaborative projects, reflecting
+        my journey through Computer Science
+        at UIC Morocco and Epitech.
+      </p>
+
+      <p>
+        From programming and software modeling
+        to full-stack web development,
+        each project represents an opportunity
+        to explore new technologies,
+        solve problems and transform
+        theoretical knowledge into practice.
+      </p>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">
+        MON PORTFOLIO / PROJETS
+      </p>
+
+      <h1>
+        De la curiosité
+        <span class="project-accent">
+          à la création.
+        </span>
+      </h1>
+
+      <p class="lead">
+        Une collection de mes projets académiques,
+        personnels et collaboratifs,
+        reflétant mon parcours en informatique
+        à l'UIC Maroc et à Epitech.
+      </p>
+
+      <p>
+        De la programmation à la modélisation
+        logicielle, en passant par le développement
+        web full-stack, chaque projet représente
+        une occasion de découvrir de nouvelles
+        technologies, de résoudre des problèmes
+        et de mettre mes connaissances en pratique.
+      </p>
+
+    </div>
+
+    <div class="project-navigation">
+
+      <a href="#featured" class="btn secondary">
+
+        <span data-lang="en">
+          Featured projects
+        </span>
+
+        <span data-lang="fr" hidden>
+          Projets principaux
+        </span>
+
+      </a>
+
+      <a href="#team" class="btn secondary">
+
+        <span data-lang="en">
+          Collaborative projects
+        </span>
+
+        <span data-lang="fr" hidden>
+          Projets collaboratifs
+        </span>
+
+      </a>
+
+      <a href="#practice" class="btn secondary">
+
+        <span data-lang="en">
+          Bootcamps &amp; practice
+        </span>
+
+        <span data-lang="fr" hidden>
+          Bootcamps et exercices
+        </span>
+
+      </a>
+
+      <a href="https://github.com/wissal456r"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="github-button">
+
+        <svg aria-hidden="true">
+          <use href="#github-icon"></use>
+        </svg>
+
+        <span data-lang="en">
+          My GitHub profile ↗
+        </span>
+
+        <span data-lang="fr" hidden>
+          Mon profil GitHub ↗
+        </span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="projects-section" id="featured">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">
+        01 / SELECTED PROJECTS
+      </p>
+
+      <h2>
+        Ideas transformed
+        <span class="project-accent">
+          into projects.
+        </span>
+      </h2>
+
+      <p>
+        Projects exploring programming,
+        software architecture and web development.
+      </p>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">
+        01 / PROJETS PRINCIPAUX
+      </p>
+
+      <h2>
+        Des idées transformées
+        <span class="project-accent">
+          en projets.
+        </span>
+      </h2>
+
+      <p>
+        Des projets autour de la programmation,
+        de l'architecture logicielle
+        et du développement web.
+      </p>
+
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-item" id="chrono">
+
+        <div class="project-visual">
+
+          <span class="project-number">01</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <rect x="7" y="12"
+                  width="66" height="48" rx="5"/>
+
+            <path d="M25 29L15 36L25 43"/>
+
+            <path d="M55 29L65 36L55 43"/>
+
+            <path d="M44 24L36 48"/>
+
+            <path d="M30 69H50M40 60V69"/>
+
+          </svg>
+
+          <span class="visual-title">
+            CHRONO DUEL ARENA
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">C++</span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Team project
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Projet en équipe
+            </span>
+
+          </div>
+
+          <h3>Chrono Duel Arena</h3>
+
+          <p data-lang="en">
+            A console-based fighting game
+            developed in collaboration with
+            Yasmine Baba. The game combines
+            strategy, timed combat and resource
+            management, allowing players to
+            compete against each other
+            or a computer-controlled opponent.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un jeu de combat en console
+            développé en collaboration
+            avec Yasmine Baba.
+            Le jeu combine stratégie,
+            combats chronométrés et gestion
+            des ressources, permettant
+            d'affronter un autre joueur
+            ou un adversaire contrôlé
+            par l'ordinateur.
+          </p>
+
+          <div class="technology-list">
+
+            <span>C++</span>
+            <span>Algorithms</span>
+            <span>Game Logic</span>
+            <span>ASCII Animation</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Key features</h4>
+
+            <ul>
+              <li>Player vs Player mode</li>
+              <li>Player vs Machine mode</li>
+              <li>Timed combat rounds</li>
+              <li>Health and energy management</li>
+              <li>Attack, defense and healing</li>
+              <li>Special attacks and animations</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Fonctionnalités principales</h4>
+
+            <ul>
+              <li>Mode Joueur contre Joueur</li>
+              <li>Mode Joueur contre Machine</li>
+              <li>Combats chronométrés</li>
+              <li>Gestion de la vie et de l'énergie</li>
+              <li>Attaque, défense et soins</li>
+              <li>Attaques spéciales et animations</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I learned</h4>
+
+              <p>
+                Managing game states, implementing
+                algorithms, organizing functions,
+                handling user input, debugging
+                and collaborating on a shared
+                programming project.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai appris</h4>
+
+              <p>
+                Gérer les états du jeu,
+                implémenter des algorithmes,
+                organiser les fonctions,
+                traiter les entrées utilisateur,
+                déboguer et collaborer
+                sur un projet commun.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/wissal456r/chrono-duel-arena-cpp"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                View source code ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir le code source ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+      <article class="project-item" id="uml">
+
+        <div class="project-visual">
+
+          <span class="project-number">02</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <rect x="25" y="5"
+                  width="30" height="20" rx="3"/>
+
+            <rect x="4" y="51"
+                  width="30" height="22" rx="3"/>
+
+            <rect x="46" y="51"
+                  width="30" height="22" rx="3"/>
+
+            <path d="M40 25V38H19V51"/>
+
+            <path d="M40 38H61V51"/>
+
+            <path d="M30 12H50M30 18H50"/>
+
+            <path d="M10 59H28M10 65H28"/>
+
+            <path d="M52 59H70M52 65H70"/>
+
+          </svg>
+
+          <span class="visual-title">
+            SOFTWARE MODELING / UML
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">UML</span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Academic project
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Projet académique
+            </span>
+
+          </div>
+
+          <h3 data-lang="en">
+            Online Course Registration System
+          </h3>
+
+          <h3 data-lang="fr" hidden>
+            Système d'inscription aux cours en ligne
+          </h3>
+
+          <p data-lang="en">
+            A software modeling project using
+            Harvard University as an academic
+            case study. The objective was to
+            design a proposed online course
+            registration system by analyzing
+            user requirements, system behavior
+            and interactions between students,
+            instructors and administrators.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un projet de modélisation logicielle
+            utilisant l'université Harvard
+            comme cadre d'étude académique.
+            L'objectif était de concevoir
+            un système d'inscription aux cours
+            en analysant les besoins,
+            le comportement du système
+            et les interactions entre étudiants,
+            enseignants et administrateurs.
+          </p>
+
+          <div class="technology-list">
+
+            <span>UML</span>
+            <span>Software Design</span>
+            <span>System Modeling</span>
+            <span>Requirements Analysis</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>System design</h4>
+
+            <ul>
+              <li>Student and administrator roles</li>
+              <li>Course selection and registration</li>
+              <li>Prerequisite verification</li>
+              <li>Use case diagrams</li>
+              <li>Class and sequence diagrams</li>
+              <li>Activity diagrams</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Conception du système</h4>
+
+            <ul>
+              <li>Rôles des étudiants et administrateurs</li>
+              <li>Sélection et inscription aux cours</li>
+              <li>Vérification des prérequis</li>
+              <li>Diagrammes de cas d'utilisation</li>
+              <li>Diagrammes de classes et de séquence</li>
+              <li>Diagrammes d'activité</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I learned</h4>
+
+              <p>
+                Understanding user requirements,
+                designing system architecture
+                and using UML diagrams
+                to represent software behavior
+                before implementation.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai appris</h4>
+
+              <p>
+                Comprendre les besoins utilisateurs,
+                concevoir l'architecture d'un système
+                et utiliser les diagrammes UML
+                pour représenter le comportement
+                d'un logiciel avant sa réalisation.
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </article>
+      <article class="project-item" id="portfolio">
+
+        <div class="project-visual">
+
+          <span class="project-number">03</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <rect x="5" y="10"
+                  width="70" height="58" rx="5"/>
+
+            <path d="M5 24H75"/>
+
+            <circle cx="13" cy="17" r="1"/>
+
+            <circle cx="20" cy="17" r="1"/>
+
+            <circle cx="27" cy="17" r="1"/>
+
+            <circle cx="23" cy="39" r="8"/>
+
+            <path d="M12 57Q23 43 34 57"/>
+
+            <path d="M43 35H65M43 43H60M43 51H65"/>
+
+          </svg>
+
+          <span class="visual-title">
+            PERSONAL PORTFOLIO
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">WEB</span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Personal project
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Projet personnel
+            </span>
+
+          </div>
+
+          <h3 data-lang="en">
+            Personal Portfolio Website
+          </h3>
+
+          <h3 data-lang="fr" hidden>
+            Site portfolio personnel
+          </h3>
+
+          <p data-lang="en">
+            A personal website designed to present
+            my academic background, professional
+            experiences, technical skills
+            and development projects through
+            a modern, responsive and bilingual
+            digital experience.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un site web personnel conçu
+            pour présenter mon parcours académique,
+            mes expériences professionnelles,
+            mes compétences techniques
+            et mes projets à travers une interface
+            moderne, responsive et bilingue.
+          </p>
+
+          <div class="technology-list">
+
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Responsive Design</span>
+            <span>Formspree</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Key features</h4>
+
+            <ul>
+              <li>Multi-page website architecture</li>
+              <li>English and French interface</li>
+              <li>Dark and light mode</li>
+              <li>Responsive layouts</li>
+              <li>Interactive project cards</li>
+              <li>GitHub integration and contact form</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Fonctionnalités principales</h4>
+
+            <ul>
+              <li>Architecture web multipage</li>
+              <li>Interface en anglais et français</li>
+              <li>Mode clair et sombre</li>
+              <li>Mise en page responsive</li>
+              <li>Cartes de projets interactives</li>
+              <li>Liens GitHub et formulaire de contact</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I practiced</h4>
+
+              <p>
+                Frontend development, interface
+                design, responsive layouts,
+                CSS styling and JavaScript
+                interactions, while creating
+                a consistent professional identity.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai pratiqué</h4>
+
+              <p>
+                Le développement frontend,
+                la conception d'interfaces,
+                le responsive design, les styles CSS
+                et les interactions JavaScript,
+                tout en créant une identité
+                professionnelle cohérente.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="index.html" class="github-button">
+
+              <span data-lang="en">
+                Explore website ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Découvrir le site ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="projects-section alt" id="team">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">
+        02 / COLLABORATIVE DEVELOPMENT
+      </p>
+
+      <h2>
+        Creating
+        <span class="project-accent">
+          together.
+        </span>
+      </h2>
+
+      <p>
+        Collaborative projects combining
+        different technologies, teamwork,
+        problem-solving and software development.
+      </p>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">
+        02 / DÉVELOPPEMENT COLLABORATIF
+      </p>
+
+      <h2>
+        Créer
+        <span class="project-accent">
+          ensemble.
+        </span>
+      </h2>
+
+      <p>
+        Des projets collaboratifs combinant
+        différentes technologies, le travail
+        en équipe, la résolution de problèmes
+        et le développement logiciel.
+      </p>
+
+    </div>
+
+    <div class="projects-grid">
+
+      <article class="project-item" id="time-manager">
+
+        <div class="project-visual">
+
+          <span class="project-number">04</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <circle cx="40" cy="40" r="30"/>
+
+            <path d="M40 18V40L55 50"/>
+
+            <path d="M40 10V14M40 66V70"/>
+
+            <path d="M10 40H14M66 40H70"/>
+
+            <circle cx="40" cy="40" r="2"/>
+
+          </svg>
+
+          <span class="visual-title">
+            TIME MANAGER / EPITECH
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">
+              FULL STACK
+            </span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Epitech team project
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Projet d'équipe Epitech
+            </span>
+
+          </div>
+
+          <h3>Time Manager</h3>
+
+          <p data-lang="en">
+            A collaborative time-management
+            application project developed
+            during my academic exchange
+            at Epitech. The project combines
+            backend development with Elixir
+            and Phoenix, database integration
+            with PostgreSQL and frontend
+            development using Vue.js.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un projet collaboratif d'application
+            de gestion du temps réalisé
+            pendant mon échange académique
+            à Epitech. Le projet combine
+            le développement backend avec
+            Elixir et Phoenix, l'intégration
+            d'une base de données PostgreSQL
+            et le développement frontend
+            avec Vue.js.
+          </p>
+
+          <div class="technology-list">
+
+            <span>Elixir</span>
+            <span>Phoenix</span>
+            <span>Vue.js 3</span>
+            <span>PostgreSQL</span>
+            <span>Ecto</span>
+            <span>Axios</span>
+            <span>Vite</span>
+            <span>Git</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Project architecture</h4>
+
+            <ul>
+              <li>Elixir and Phoenix backend</li>
+              <li>Vue.js frontend</li>
+              <li>PostgreSQL database integration</li>
+              <li>Frontend and backend communication</li>
+              <li>Mobile project structure</li>
+              <li>Collaborative GitHub development</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Architecture du projet</h4>
+
+            <ul>
+              <li>Backend Elixir et Phoenix</li>
+              <li>Frontend Vue.js</li>
+              <li>Intégration de PostgreSQL</li>
+              <li>Communication frontend et backend</li>
+              <li>Structure de projet mobile</li>
+              <li>Développement collaboratif sur GitHub</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>Technical learning</h4>
+
+              <p>
+                Exploring functional programming,
+                full-stack application architecture,
+                database integration, modern
+                frameworks and collaborative
+                development workflows.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Apprentissage technique</h4>
+
+              <p>
+                Découvrir la programmation
+                fonctionnelle, l'architecture
+                des applications full-stack,
+                l'intégration des bases de données,
+                les frameworks modernes
+                et le développement collaboratif.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/epitech-A-W-Y/time_manager"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                Team repository ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Dépôt de l'équipe ↗
+              </span>
+
+            </a>
+
+            <a href="https://github.com/wissal456r/time_manager"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button secondary-link">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                My repository ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Mon dépôt ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+      <article class="project-item" id="ecommerce">
+
+        <div class="project-visual">
+
+          <span class="project-number">05</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <path d="M7 12H18L28 50H62L73 23H22"/>
+
+            <path d="M28 50L24 58H64"/>
+
+            <circle cx="31" cy="68" r="5"/>
+
+            <circle cx="59" cy="68" r="5"/>
+
+            <path d="M35 32H60M39 41H57"/>
+
+          </svg>
+
+          <span class="visual-title">
+            E-COMMERCE / PHP
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">
+              PHP / MYSQL
+            </span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Collaborative project
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Projet collaboratif
+            </span>
+
+          </div>
+
+          <h3 data-lang="en">
+            E-commerce Web Application
+          </h3>
+
+          <h3 data-lang="fr" hidden>
+            Application web e-commerce
+          </h3>
+
+          <p data-lang="en">
+            A collaborative academic project
+            focused on the design of a dynamic
+            online shopping platform using PHP
+            and MySQL. The project explores
+            server-side programming,
+            relational database management
+            and the architecture of an
+            e-commerce system.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un projet académique collaboratif
+            consacré à la conception d'une
+            plateforme de commerce en ligne
+            utilisant PHP et MySQL.
+            Le projet explore la programmation
+            côté serveur, la gestion des bases
+            de données relationnelles
+            et l'architecture d'un système
+            e-commerce.
+          </p>
+
+          <div class="technology-list">
+
+            <span>PHP</span>
+            <span>MySQL</span>
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>SQL</span>
+            <span>CRUD</span>
+            <span>Sessions</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Planned system features</h4>
+
+            <ul>
+              <li>User registration and authentication</li>
+              <li>Product catalog and categories</li>
+              <li>Shopping cart management</li>
+              <li>Order processing and history</li>
+              <li>Administrator dashboard</li>
+              <li>Relational database structure</li>
+              <li>Password hashing and session handling</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Fonctionnalités prévues</h4>
+
+            <ul>
+              <li>Inscription et authentification</li>
+              <li>Catalogue et catégories de produits</li>
+              <li>Gestion du panier</li>
+              <li>Traitement et historique des commandes</li>
+              <li>Tableau de bord administrateur</li>
+              <li>Structure de base de données relationnelle</li>
+              <li>Hachage des mots de passe et sessions</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>Technical learning</h4>
+
+              <p>
+                Exploring PHP backend architecture,
+                database relationships, CRUD
+                operations, authentication,
+                session management and the
+                separation of presentation
+                and business logic.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Apprentissage technique</h4>
+
+              <p>
+                Découvrir l'architecture backend PHP,
+                les relations entre les données,
+                les opérations CRUD,
+                l'authentification,
+                la gestion des sessions
+                et la séparation entre présentation
+                et logique métier.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/Yasmine12-dev/ecommerce-php"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                View project on GitHub ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir le projet sur GitHub ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="projects-section" id="practice">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">
+        03 / CONTINUOUS LEARNING
+      </p>
+
+      <h2>
+        Learning through
+        <span class="project-accent">
+          practice.
+        </span>
+      </h2>
+
+      <p>
+        Bootcamps, programming exercises
+        and personal repositories that
+        document my technical development.
+      </p>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">
+        03 / APPRENTISSAGE CONTINU
+      </p>
+
+      <h2>
+        Apprendre par
+        <span class="project-accent">
+          la pratique.
+        </span>
+      </h2>
+
+      <p>
+        Des bootcamps, exercices de programmation
+        et dépôts personnels qui reflètent
+        ma progression technique.
+      </p>
+
+    </div>
+
+    <div class="projects-grid">
+      <article class="project-item" id="python">
+
+        <div class="project-visual">
+
+          <span class="project-number">06</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <rect x="5" y="10"
+                  width="70" height="60" rx="5"/>
+
+            <path d="M5 24H75"/>
+
+            <path d="M15 35L23 43L15 51"/>
+
+            <path d="M30 51H50"/>
+
+            <circle cx="13" cy="17" r="1"/>
+
+            <circle cx="20" cy="17" r="1"/>
+
+            <circle cx="27" cy="17" r="1"/>
+
+          </svg>
+
+          <span class="visual-title">
+            PYTHON BOOTCAMP
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">
+              PYTHON
+            </span>
+
+            <span class="category-label">
+              EPITECH
+            </span>
+
+          </div>
+
+          <h3>Python Bootcamp</h3>
+
+          <p data-lang="en">
+            A collection of practical Python
+            programming exercises completed
+            as part of my learning journey.
+            The bootcamp focuses on developing
+            programming fundamentals and
+            improving logical problem-solving
+            through hands-on challenges.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Une collection d'exercices pratiques
+            de programmation Python réalisés
+            pendant ma formation.
+            Le bootcamp vise à développer
+            les bases de la programmation
+            et à améliorer la résolution
+            logique de problèmes
+            à travers des exercices pratiques.
+          </p>
+
+          <div class="technology-list">
+
+            <span>Python</span>
+            <span>Algorithms</span>
+            <span>Functions</span>
+            <span>Data Structures</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Programming concepts</h4>
+
+            <ul>
+              <li>Variables and data types</li>
+              <li>Conditions and loops</li>
+              <li>Functions and reusable code</li>
+              <li>Lists and dictionaries</li>
+              <li>Problem-solving exercises</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Concepts de programmation</h4>
+
+            <ul>
+              <li>Variables et types de données</li>
+              <li>Conditions et boucles</li>
+              <li>Fonctions et code réutilisable</li>
+              <li>Listes et dictionnaires</li>
+              <li>Exercices de résolution de problèmes</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I learned</h4>
+
+              <p>
+                Writing structured Python programs,
+                manipulating data structures
+                and approaching programming
+                challenges step by step.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai appris</h4>
+
+              <p>
+                Écrire des programmes Python
+                structurés, manipuler les structures
+                de données et résoudre
+                les problèmes progressivement.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/wissal456r/python_bootcamp"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                View Python repository ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir le dépôt Python ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+      <article class="project-item" id="webbootcamp">
+
+        <div class="project-visual">
+
+          <span class="project-number">07</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <rect x="5" y="10"
+                  width="70" height="60" rx="5"/>
+
+            <path d="M5 24H75"/>
+
+            <rect x="13" y="32"
+                  width="54" height="12" rx="2"/>
+
+            <rect x="13" y="51"
+                  width="15" height="12" rx="2"/>
+
+            <rect x="33" y="51"
+                  width="15" height="12" rx="2"/>
+
+            <rect x="53" y="51"
+                  width="14" height="12" rx="2"/>
+
+          </svg>
+
+          <span class="visual-title">
+            WEB DEVELOPMENT BOOTCAMP
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">
+              WEB DEVELOPMENT
+            </span>
+
+            <span class="category-label">
+              EPITECH
+            </span>
+
+          </div>
+
+          <h3 data-lang="en">
+            Web Development Bootcamp
+          </h3>
+
+          <h3 data-lang="fr" hidden>
+            Bootcamp développement web
+          </h3>
+
+          <p data-lang="en">
+            A series of practical web-development
+            exercises organized around progressive
+            learning activities, exploring
+            web page structure, interface styling
+            and development workflows.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Une série d'exercices pratiques
+            de développement web organisés
+            autour d'activités progressives,
+            permettant d'explorer la structure
+            des pages, la mise en forme
+            des interfaces et les méthodes
+            de développement.
+          </p>
+
+          <div class="technology-list">
+
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Web Development</span>
+            <span>Git</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Learning areas</h4>
+
+            <ul>
+              <li>Web page structure</li>
+              <li>Interface styling</li>
+              <li>Layout organization</li>
+              <li>Practical development exercises</li>
+              <li>Source code organization</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Domaines d'apprentissage</h4>
+
+            <ul>
+              <li>Structure des pages web</li>
+              <li>Mise en forme des interfaces</li>
+              <li>Organisation des mises en page</li>
+              <li>Exercices pratiques de développement</li>
+              <li>Organisation du code source</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I learned</h4>
+
+              <p>
+                Building web pages progressively,
+                organizing interface elements
+                and developing a more structured
+                approach to frontend development.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai appris</h4>
+
+              <p>
+                Construire des pages web
+                progressivement, organiser
+                les éléments d'interface
+                et développer une approche
+                structurée du développement frontend.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/wissal456r/bootcamp-web"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                View web repository ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir le dépôt web ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+      <article class="project-item" id="myweb">
+
+        <div class="project-visual">
+
+          <span class="project-number">08</span>
+
+          <svg viewBox="0 0 80 80">
+
+            <path d="M12 17H34L42 25H68V65H12Z"/>
+
+            <path d="M29 36L21 44L29 52"/>
+
+            <path d="M51 36L59 44L51 52"/>
+
+            <path d="M44 32L36 56"/>
+
+          </svg>
+
+          <span class="visual-title">
+            MY PERSONAL WEB
+          </span>
+
+        </div>
+
+        <div class="project-body">
+
+          <div class="project-category">
+
+            <span class="category-label">
+              PROGRAMMING
+            </span>
+
+            <span class="category-label"
+                  data-lang="en">
+              Personal repository
+            </span>
+
+            <span class="category-label"
+                  data-lang="fr" hidden>
+              Dépôt personnel
+            </span>
+
+          </div>
+
+          <h3>My Personal Web</h3>
+
+          <p data-lang="en">
+            A personal development repository
+            containing programming assignments,
+            source files and practical exercises,
+            including C++ programming practice.
+            It reflects my independent learning
+            and continuous technical exploration.
+          </p>
+
+          <p data-lang="fr" hidden>
+            Un dépôt personnel regroupant
+            des devoirs de programmation,
+            des fichiers sources et des exercices
+            pratiques, notamment en C++.
+            Il reflète mon apprentissage autonome
+            et mon exploration continue
+            des technologies.
+          </p>
+
+          <div class="technology-list">
+
+            <span>C++</span>
+            <span>Programming</span>
+            <span>Git</span>
+            <span>GitHub</span>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="en">
+
+            <h4>Development practice</h4>
+
+            <ul>
+              <li>Programming assignments</li>
+              <li>Source code organization</li>
+              <li>Independent technical practice</li>
+              <li>Version control</li>
+            </ul>
+
+          </div>
+
+          <div class="project-features"
+               data-lang="fr" hidden>
+
+            <h4>Pratique du développement</h4>
+
+            <ul>
+              <li>Devoirs de programmation</li>
+              <li>Organisation du code source</li>
+              <li>Pratique technique autonome</li>
+              <li>Gestion de versions</li>
+            </ul>
+
+          </div>
+
+          <div class="project-learning">
+
+            <div data-lang="en">
+
+              <h4>What I learned</h4>
+
+              <p>
+                Organizing development files,
+                documenting my progress
+                and strengthening programming
+                skills through regular practice.
+              </p>
+
+            </div>
+
+            <div data-lang="fr" hidden>
+
+              <h4>Ce que j'ai appris</h4>
+
+              <p>
+                Organiser les fichiers de développement,
+                documenter ma progression
+                et renforcer mes compétences
+                en programmation par la pratique.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="github-actions">
+
+            <a href="https://github.com/wissal456r/my-personal-web"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="github-button">
+
+              <svg aria-hidden="true">
+                <use href="#github-icon"></use>
+              </svg>
+
+              <span data-lang="en">
+                View GitHub repository ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir le dépôt GitHub ↗
+              </span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="projects-section">
+
+  <div class="container">
+
+    <div class="github-profile-panel">
+
+      <div>
+
+        <div data-lang="en">
+
+          <p class="eyebrow">
+            EXPLORE MY CODE
+          </p>
+
+          <h2>
+            More on
+            <span class="project-accent">
+              GitHub.
+            </span>
+          </h2>
+
+          <p>
+            Explore my repositories,
+            programming exercises,
+            collaborative work and ongoing
+            development projects.
+          </p>
+
+        </div>
+
+        <div data-lang="fr" hidden>
+
+          <p class="eyebrow">
+            DÉCOUVRIR MON CODE
+          </p>
+
+          <h2>
+            Retrouvez-moi sur
+            <span class="project-accent">
+              GitHub.
+            </span>
+          </h2>
+
+          <p>
+            Découvrez mes dépôts,
+            mes exercices de programmation,
+            mes collaborations et mes projets
+            de développement en cours.
+          </p>
+
+        </div>
+
+      </div>
+
+      <a href="https://github.com/wissal456r"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="github-button">
+
+        <svg aria-hidden="true">
+          <use href="#github-icon"></use>
+        </svg>
+
+        <span data-lang="en">
+          Visit my GitHub profile ↗
+        </span>
+
+        <span data-lang="fr" hidden>
+          Visiter mon profil GitHub ↗
+        </span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="projects-section alt">
+
+  <div class="container cta-panel">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">
+        LET'S COLLABORATE
+      </p>
+
+      <h2>
+        Great ideas begin
+        <span class="project-accent">
+          with a conversation.
+        </span>
+      </h2>
+
+      <p>
+        Interested in my projects,
+        technical background or future
+        collaboration opportunities?
+        Feel free to get in touch.
+      </p>
+
+      <a href="contact.html" class="btn primary">
+        Contact me ↗
+      </a>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">
+        COLLABORONS ENSEMBLE
+      </p>
+
+      <h2>
+        Les grandes idées commencent
+        <span class="project-accent">
+          par une conversation.
+        </span>
+      </h2>
+
+      <p>
+        Vous souhaitez échanger au sujet
+        de mes projets, de mon parcours
+        technique ou de futures opportunités
+        de collaboration ?
+        N'hésitez pas à me contacter.
+      </p>
+
+      <a href="contact.html" class="btn primary">
+        Me contacter ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+<footer class="footer">
+
+  <div class="container footer-inner">
+
+    <small>
+      © 2026 Wissal Aboulkheri
+    </small>
+
+    <small data-lang="en">
+      Computer Science · UIC Morocco · Epitech
+    </small>
+
+    <small data-lang="fr" hidden>
+      Informatique · UIC Maroc · Epitech
+    </small>
+
+    <a href="https://github.com/wissal456r"
+       target="_blank"
+       rel="noopener noreferrer">
+
+      GitHub ↗
+
+    </a>
+
+  </div>
+
+</footer>
+
+<a href="#top"
+   class="back-to-top"
+   aria-label="Back to top">
+
+  ↑
+
+</a>
+
+</body>
+</html>

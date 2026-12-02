@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Learn about Wissal Aboulkheri, a Computer Science student at UIC Morocco on exchange at Epitech. Discover her education, technical interests, internships and professional goals.">
+
+  <title>About Wissal Aboulkheri | Education &amp; Experience</title>
+
+  <link rel="canonical" href="https://wissal-aboulkheri.vercel.app/about.html">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    .about-logo {
+      display: grid;
+      place-items: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--accent, var(--cyan, #b9a6f5));
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .about-profile {
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .about-photo {
+      display: block;
+      width: 100%;
+      max-width: 280px;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      object-position: center 30%;
+      margin: 0 auto 25px;
+      border-radius: 16px;
+      border: 2px solid var(--accent, var(--cyan, #b9a6f5));
+      box-shadow: 0 15px 40px #0003;
+      transition: transform 0.4s ease;
+    }
+
+    .about-photo:hover {
+      transform: scale(1.025);
+    }
+
+    .about-profile h3 {
+      margin-bottom: 5px;
+    }
+
+    .about-profile .hobby-list {
+      justify-content: center;
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    .about-languages {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .about-language-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      padding: 26px;
+      transition: transform 0.3s ease,
+                  border-color 0.3s ease,
+                  box-shadow 0.3s ease;
+    }
+
+    .about-language-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--accent, var(--cyan, #b9a6f5));
+      box-shadow: 0 15px 35px #0002;
+    }
+
+    .about-language-heading {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .about-language-symbol {
+      display: grid;
+      place-items: center;
+      width: 56px;
+      height: 56px;
+      flex-shrink: 0;
+      border-radius: 12px;
+      background: var(--panel2);
+      color: var(--accent, var(--cyan, #b9a6f5));
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+
+    .about-language-heading h3 {
+      margin: 0 0 3px;
+    }
+
+    .about-language-heading small {
+      color: var(--muted);
+    }
+
+    .about-level {
+      display: inline-block;
+      margin-bottom: 12px;
+      padding: 6px 12px;
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      color: var(--accent, var(--cyan, #b9a6f5));
+      border-radius: 30px;
+      font-size: 0.77rem;
+      font-weight: 700;
+    }
+
+    .about-language-card p {
+      font-size: 0.92rem;
+    }
+
+    .about-skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .about-skill-tags span {
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--text);
+      font-size: 0.85rem;
+      transition: transform 0.3s ease,
+                  border-color 0.3s ease;
+    }
+
+    .about-skill-tags span:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent, var(--cyan, #b9a6f5));
+    }
+
+    .about-profile {
+      animation: profileAppear 0.9s ease both;
+    }
+
+    @keyframes profileAppear {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 850px) {
+
+      .about-languages {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo {
+        max-width: 240px;
+      }
+
+      .nav-controls {
+        order: 2;
+      }
+
+    }
+
+    @media (max-width: 610px) {
+
+      .about-language-card {
+        padding: 22px;
+      }
+
+      .about-photo {
+        max-width: 220px;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      .about-profile {
+        animation: none;
+      }
+
+      .about-photo,
+      .about-language-card,
+      .about-skill-tags span {
+        transition: none;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body id="top">
+<header class="header">
+
+  <div class="container nav">
+
+    <a href="index.html" class="logo">
+
+      <span class="about-logo">WA</span>
+
+      <span class="logo-text">
+
+        <strong>Wissal Aboulkheri</strong>
+
+        <small data-lang="en">
+          Computer Science Student
+        </small>
+
+        <small data-lang="fr" hidden>
+          Étudiante en informatique
+        </small>
+
+      </span>
+
+    </a>
+    <nav class="links" data-lang="en">
+
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="experience.html">Experience</a>
+      <a href="skills.html">Skills</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+    <nav class="links" data-lang="fr" hidden>
+
+      <a href="index.html">Accueil</a>
+      <a href="about.html" aria-current="page">À propos</a>
+      <a href="projects.html">Projets</a>
+      <a href="experience.html">Expérience</a>
+      <a href="skills.html">Compétences</a>
+      <a href="contact.html">Contact</a>
+
+    </nav>
+
+    <div class="nav-controls">
+
+      <select id="language" aria-label="Website language">
+
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+
+      </select>
+
+      <button id="theme-toggle"
+              type="button"
+              aria-label="Change color theme">
+      </button>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<main>
+<section class="page-intro">
+
+  <div class="container">
+
+    <div class="split">
+
+      <div class="reveal" data-lang="en">
+
+        <p class="eyebrow">ABOUT / MY STORY</p>
+
+        <h1>
+          Curious by nature.
+          <span class="blue">Driven by technology.</span>
+        </h1>
+
+        <p class="lead">
+          I'm Wissal Aboulkheri, a third-year Computer
+          Science student at the International University
+          of Casablanca (UIC Morocco), currently on
+          academic exchange at Epitech.
+        </p>
+
+        <p>
+          My interest in computer science comes from
+          a desire to understand how technology works
+          and how it can be used to develop meaningful,
+          reliable and innovative solutions.
+        </p>
+
+        <p>
+          Through academic projects, international
+          learning and professional internships,
+          I have developed a growing interest in
+          software engineering, web development,
+          information systems and network security.
+        </p>
+
+        <p>
+          I value curiosity, adaptability, collaboration
+          and continuous improvement, both in my
+          academic journey and professional development.
+        </p>
+
+      </div>
+      <div class="reveal" data-lang="fr" hidden>
+
+        <p class="eyebrow">À PROPOS / MON HISTOIRE</p>
+
+        <h1>
+          Curieuse de nature.
+          <span class="blue">Passionnée de technologie.</span>
+        </h1>
+
+        <p class="lead">
+          Je suis Wissal Aboulkheri, étudiante en
+          troisième année d'informatique à l'Université
+          Internationale de Casablanca (UIC Maroc),
+          actuellement en échange académique à Epitech.
+        </p>
+
+        <p>
+          Mon intérêt pour l'informatique vient de
+          mon envie de comprendre le fonctionnement
+          des technologies et leur capacité à apporter
+          des solutions utiles, fiables et innovantes.
+        </p>
+
+        <p>
+          Grâce à mes projets académiques, mon échange
+          international et mes stages professionnels,
+          j'ai développé un intérêt pour l'ingénierie
+          logicielle, le développement web, les systèmes
+          d'information et la sécurité des réseaux.
+        </p>
+
+        <p>
+          J'accorde une grande importance à la curiosité,
+          à l'adaptabilité, à la collaboration
+          et à l'amélioration continue.
+        </p>
+
+      </div>
+      <aside class="card about-profile">
+
+        
+<img
+  src="./wissal-professional-photo-2.png"
+  alt="Portrait of Wissal Aboulkheri"
+  class="about-photo">
+
+
+        <p class="eyebrow" data-lang="en">
+          PERSONAL PROFILE
+        </p>
+
+        <p class="eyebrow" data-lang="fr" hidden>
+          PROFIL PERSONNEL
+        </p>
+
+        <h3>Wissal Aboulkheri</h3>
+
+        <p>UIC Morocco · Epitech</p>
+
+        <div class="hobby-list">
+
+          <span data-lang="en">Curious</span>
+          <span data-lang="fr" hidden>Curieuse</span>
+
+          <span>Adaptable</span>
+
+          <span data-lang="en">Motivated</span>
+          <span data-lang="fr" hidden>Motivée</span>
+
+        </div>
+
+        <a href="https://github.com/wissal456r"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="text-link">
+
+          <span data-lang="en">
+            Explore my GitHub ↗
+          </span>
+
+          <span data-lang="fr" hidden>
+            Découvrir mon GitHub ↗
+          </span>
+
+        </a>
+
+      </aside>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section" id="uic">
+
+  <div class="container">
+    <div data-lang="en">
+
+      <p class="eyebrow">01 / ACADEMIC FOUNDATION</p>
+
+      <h2>
+        Building strong foundations
+        <span class="blue">at UIC.</span>
+      </h2>
+
+      <p class="section-description">
+        My studies at the International University
+        of Casablanca have introduced me to different
+        areas of computer science, combining theoretical
+        knowledge, analytical thinking and practical work.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">01 / PROGRAMMING</span>
+
+          <h3>Programming and Algorithms</h3>
+
+          <p>
+            I have studied C, C++, Java and Python,
+            developing a foundation in programming logic,
+            functions, loops, conditions, data structures
+            and algorithmic problem-solving.
+          </p>
+
+          <p>
+            Academic projects have helped me understand
+            how to organize programs and translate
+            theoretical concepts into working solutions.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / WEB &amp; DATA</span>
+
+          <h3>Web Technologies and Databases</h3>
+
+          <p>
+            I explored HTML, CSS, JavaScript and PHP,
+            learning how websites are structured,
+            styled and connected to application logic.
+          </p>
+
+          <p>
+            I also studied SQL, relational databases
+            and database management systems,
+            developing an understanding of data
+            organization and retrieval.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / SYSTEMS</span>
+
+          <h3>Operating Systems and Networks</h3>
+
+          <p>
+            My coursework introduced me to Linux,
+            Unix, operating systems, systems programming,
+            computer networks and client-server architecture.
+          </p>
+
+          <p>
+            These subjects helped me understand
+            the infrastructure behind software
+            applications and digital services.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">04 / MODELING</span>
+
+          <h3>Software Modeling and Analytical Skills</h3>
+
+          <p>
+            I studied UML diagrams, software requirements,
+            system design and the representation
+            of interactions between system components.
+          </p>
+
+          <p>
+            My education also includes calculus,
+            linear algebra, probability, statistics,
+            operational research, design thinking
+            and technical writing.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="learning-box">
+
+        <h3>What I gained from UIC</h3>
+
+        <p>
+          My university education has strengthened
+          my analytical thinking and taught me
+          to approach problems systematically,
+          understand requirements and explore
+          appropriate technical solutions.
+        </p>
+
+      </div>
+
+    </div>
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">01 / FORMATION UNIVERSITAIRE</p>
+
+      <h2>
+        Construire des bases solides
+        <span class="blue">à l'UIC.</span>
+      </h2>
+
+      <p class="section-description">
+        Mes études à l'Université Internationale
+        de Casablanca m'ont permis de découvrir
+        plusieurs domaines de l'informatique,
+        en associant théorie, analyse et pratique.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">01 / PROGRAMMATION</span>
+
+          <h3>Programmation et algorithmique</h3>
+
+          <p>
+            J'ai étudié C, C++, Java et Python,
+            en développant mes connaissances en logique
+            de programmation, fonctions, boucles,
+            conditions et structures de données.
+          </p>
+
+          <p>
+            Les projets académiques m'ont appris
+            à organiser mes programmes et à transformer
+            les concepts théoriques en solutions concrètes.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / WEB ET DONNÉES</span>
+
+          <h3>Technologies web et bases de données</h3>
+
+          <p>
+            J'ai découvert HTML, CSS, JavaScript et PHP,
+            ainsi que la structure, la mise en forme
+            et le fonctionnement des applications web.
+          </p>
+
+          <p>
+            J'ai également étudié SQL, les bases
+            de données relationnelles et les systèmes
+            de gestion de bases de données.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / SYSTÈMES</span>
+
+          <h3>Systèmes d'exploitation et réseaux</h3>
+
+          <p>
+            Ma formation m'a initiée à Linux, Unix,
+            aux systèmes d'exploitation, à la programmation
+            système, aux réseaux informatiques
+            et à l'architecture client-serveur.
+          </p>
+
+          <p>
+            Ces matières m'ont permis de comprendre
+            les infrastructures qui assurent
+            le fonctionnement des applications.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">04 / MODÉLISATION</span>
+
+          <h3>Modélisation et compétences analytiques</h3>
+
+          <p>
+            J'ai étudié les diagrammes UML,
+            l'analyse des besoins, la conception
+            logicielle et les interactions entre
+            les composants d'un système.
+          </p>
+
+          <p>
+            Ma formation comprend également l'analyse
+            mathématique, l'algèbre linéaire,
+            les probabilités, les statistiques,
+            la recherche opérationnelle, le design
+            thinking et la rédaction technique.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="learning-box">
+
+        <h3>Ce que l'UIC m'a apporté</h3>
+
+        <p>
+          Ma formation a renforcé mon esprit d'analyse
+          et m'a appris à aborder les problèmes
+          de manière méthodique, à comprendre les besoins
+          et à rechercher des solutions adaptées.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section alt" id="epitech">
+
+  <div class="container">
+    <div data-lang="en">
+
+      <p class="eyebrow">02 / INTERNATIONAL EXCHANGE</p>
+
+      <h2>
+        Learning through practice
+        <span class="blue">at Epitech.</span>
+      </h2>
+
+      <p class="section-description">
+        My academic exchange at Epitech has introduced
+        me to a practical, project-oriented learning
+        environment that encourages independence,
+        collaboration and adaptability.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">01 / WEB</span>
+
+          <h3>Web Development Bootcamp</h3>
+
+          <p>
+            I practiced building web interfaces,
+            structuring pages, applying CSS styling
+            and creating responsive layouts.
+          </p>
+
+          <p>
+            This experience helped me understand
+            the relationship between technical
+            implementation, design and usability.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / JAVA</span>
+
+          <h3>Java Bootcamp</h3>
+
+          <p>
+            I strengthened my programming foundations
+            through Java exercises, practical challenges
+            and structured problem-solving activities.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / PYTHON</span>
+
+          <h3>Python Programming</h3>
+
+          <p>
+            I continued developing my Python skills
+            through exercises involving functions,
+            conditions, loops, lists and dictionaries.
+          </p>
+
+          <a href="https://github.com/wissal456r/python_bootcamp"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="text-link">
+            View repository ↗
+          </a>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">04 / NEW TECHNOLOGIES</span>
+
+          <h3>Modern Development Technologies</h3>
+
+          <p>
+            I have also explored Elixir, Vue.js and SQL,
+            broadening my understanding of different
+            programming paradigms, web frameworks
+            and database technologies.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="learning-box">
+
+        <h3>What Epitech has taught me</h3>
+
+        <p>
+          This experience has encouraged me to become
+          more independent, learn through experimentation,
+          consult technical documentation and adapt
+          to unfamiliar technologies and working methods.
+        </p>
+
+      </div>
+
+    </div>
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">02 / ÉCHANGE INTERNATIONAL</p>
+
+      <h2>
+        Apprendre par la pratique
+        <span class="blue">à Epitech.</span>
+      </h2>
+
+      <p class="section-description">
+        Mon échange académique à Epitech m'a permis
+        de découvrir une pédagogie pratique,
+        orientée projets, qui encourage l'autonomie,
+        la collaboration et l'adaptabilité.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">01 / WEB</span>
+
+          <h3>Bootcamp développement web</h3>
+
+          <p>
+            J'ai pratiqué la création d'interfaces web,
+            la structuration des pages, la mise en forme
+            CSS et la conception de sites responsives.
+          </p>
+
+          <p>
+            Cette expérience m'a permis de comprendre
+            le lien entre réalisation technique,
+            conception visuelle et ergonomie.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / JAVA</span>
+
+          <h3>Bootcamp Java</h3>
+
+          <p>
+            J'ai renforcé mes bases en programmation
+            grâce à des exercices Java, des défis
+            pratiques et des activités de résolution
+            de problèmes.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / PYTHON</span>
+
+          <h3>Programmation Python</h3>
+
+          <p>
+            J'ai poursuivi mon apprentissage de Python
+            à travers des exercices sur les fonctions,
+            les conditions, les boucles, les listes
+            et les dictionnaires.
+          </p>
+
+          <a href="https://github.com/wissal456r/python_bootcamp"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="text-link">
+            Voir le dépôt GitHub ↗
+          </a>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">04 / TECHNOLOGIES</span>
+
+          <h3>Technologies de développement modernes</h3>
+
+          <p>
+            J'ai également exploré Elixir, Vue.js et SQL,
+            afin d'élargir mes connaissances en
+            paradigmes de programmation, frameworks
+            web et technologies de bases de données.
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="learning-box">
+
+        <h3>Ce que m'a apporté Epitech</h3>
+
+        <p>
+          Cet échange m'a encouragée à développer
+          mon autonomie, à apprendre par l'expérimentation,
+          à consulter la documentation technique
+          et à m'adapter à de nouvelles méthodes de travail.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section" id="interests">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">03 / TECHNICAL INTERESTS</p>
+
+      <h2>
+        Where curiosity meets
+        <span class="blue">technical knowledge.</span>
+      </h2>
+
+      <p class="section-description">
+        I enjoy discovering different areas of computer
+        science and understanding how they contribute
+        to the development of reliable digital solutions.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-number">01</span>
+
+          <h3>Software Engineering</h3>
+
+          <p>
+            Programming, algorithms, software modeling,
+            application development and structured
+            problem-solving.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02</span>
+
+          <h3>Web Development</h3>
+
+          <p>
+            Responsive interfaces, web frameworks,
+            database integration and user-centered
+            digital experiences.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03</span>
+
+          <h3>Systems and Cybersecurity</h3>
+
+          <p>
+            Computer networks, operating systems,
+            authentication, access control
+            and secure information systems.
+          </p>
+
+        </article>
+
+      </div>
+
+      <h3 style="margin-top: 40px;">
+        Technologies I have explored
+      </h3>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">03 / INTÉRÊTS TECHNIQUES</p>
+
+      <h2>
+        Quand la curiosité rencontre
+        <span class="blue">les connaissances techniques.</span>
+      </h2>
+
+      <p class="section-description">
+        J'aime découvrir différents domaines
+        de l'informatique et comprendre leur contribution
+        au développement de solutions numériques fiables.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-number">01</span>
+
+          <h3>Ingénierie logicielle</h3>
+
+          <p>
+            Programmation, algorithmique, modélisation
+            logicielle, développement d'applications
+            et résolution structurée de problèmes.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02</span>
+
+          <h3>Développement web</h3>
+
+          <p>
+            Interfaces responsives, frameworks web,
+            intégration des bases de données
+            et conception centrée sur l'utilisateur.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03</span>
+
+          <h3>Systèmes et cybersécurité</h3>
+
+          <p>
+            Réseaux informatiques, systèmes d'exploitation,
+            authentification, contrôle d'accès
+            et sécurité des systèmes d'information.
+          </p>
+
+        </article>
+
+      </div>
+
+      <h3 style="margin-top: 40px;">
+        Technologies que j'ai explorées
+      </h3>
+
+    </div>
+
+    <div class="about-skill-tags">
+
+      <span>C</span>
+      <span>C++</span>
+      <span>Java</span>
+      <span>Python</span>
+      <span>PHP</span>
+      <span>JavaScript</span>
+      <span>Elixir</span>
+      <span>Vue.js</span>
+      <span>SQL</span>
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>UML</span>
+      <span>Linux / Unix</span>
+      <span>Git</span>
+      <span>GitHub</span>
+
+    </div>
+
+    <div class="actions">
+
+      <a href="skills.html" class="btn secondary">
+
+        <span data-lang="en">
+          Explore my technical skills →
+        </span>
+
+        <span data-lang="fr" hidden>
+          Découvrir mes compétences →
+        </span>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section alt">
+
+  <div class="container">
+    <div data-lang="en">
+
+      <p class="eyebrow">04 / PROFESSIONAL EXPERIENCE</p>
+
+      <h2>
+        Connecting knowledge
+        <span class="blue">with professional practice.</span>
+      </h2>
+
+      <p class="section-description">
+        My internships in logistics and financial services
+        have allowed me to discover how information
+        technology supports real organizational needs.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">
+            2025 / ONE-MONTH INTERNSHIP
+          </span>
+
+          <h3>MEYER &amp; MEYER</h3>
+
+          <p>
+            <strong>
+              Digital Interfaces and Information Systems
+            </strong>
+          </p>
+
+          <p>
+            I explored interface prototyping, dashboard
+            design, visual organization and the
+            presentation of operational information
+            through charts and tables.
+          </p>
+
+          <p>
+            I collaborated with the IT team on dashboard
+            improvements and gained supervised exposure
+            to network monitoring and information systems.
+          </p>
+
+          <h4>What I learned</h4>
+
+          <p>
+            The importance of usability, visual hierarchy,
+            data consistency, technical communication
+            and structured problem-solving.
+          </p>
+
+          <a href="experience.html#meyer"
+             class="text-link">
+            Discover my internship ↗
+          </a>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">
+            2026 / ONE-MONTH INTERNSHIP
+          </span>
+
+          <h3>Wafasalaf</h3>
+
+          <p>
+            <strong>
+              IT Infrastructure and Network Security
+            </strong>
+          </p>
+
+          <p>
+            My internship focused on studying Network
+            Access Control, authentication mechanisms
+            and enterprise network security.
+          </p>
+
+          <p>
+            I explored IEEE 802.1X, RADIUS, FortiNAC,
+            Cisco ISE, FortiGate and VLANs, while
+            observing supervised activities related
+            to system deployment, Wi-Fi and VPN connectivity.
+          </p>
+
+          <h4>What I learned</h4>
+
+          <p>
+            How authentication, authorization, network
+            segmentation and access policies contribute
+            to protecting enterprise information systems.
+          </p>
+
+          <a href="experience.html#wafasalaf"
+             class="text-link">
+            Discover my internship ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">04 / EXPÉRIENCE PROFESSIONNELLE</p>
+
+      <h2>
+        Relier les connaissances
+        <span class="blue">à la pratique professionnelle.</span>
+      </h2>
+
+      <p class="section-description">
+        Mes stages dans les secteurs de la logistique
+        et des services financiers m'ont permis
+        de découvrir comment l'informatique répond
+        aux besoins concrets des entreprises.
+      </p>
+
+      <div class="grid two-columns">
+
+        <article class="card">
+
+          <span class="card-number">
+            2025 / STAGE D'UN MOIS
+          </span>
+
+          <h3>MEYER &amp; MEYER</h3>
+
+          <p>
+            <strong>
+              Interfaces numériques et systèmes d'information
+            </strong>
+          </p>
+
+          <p>
+            J'ai exploré le prototypage d'interfaces,
+            la conception de tableaux de bord,
+            l'organisation visuelle et la présentation
+            des données à travers des graphiques et tableaux.
+          </p>
+
+          <p>
+            J'ai collaboré avec l'équipe informatique
+            sur l'amélioration des tableaux de bord
+            et découvert, sous supervision, la surveillance
+            réseau et les systèmes d'information.
+          </p>
+
+          <h4>Ce que j'ai appris</h4>
+
+          <p>
+            L'importance de l'ergonomie, de la hiérarchie
+            visuelle, de la cohérence des données,
+            de la communication technique et de la
+            résolution méthodique des problèmes.
+          </p>
+
+          <a href="experience.html#meyer"
+             class="text-link">
+            Découvrir mon stage ↗
+          </a>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">
+            2026 / STAGE D'UN MOIS
+          </span>
+
+          <h3>Wafasalaf</h3>
+
+          <p>
+            <strong>
+              Infrastructure informatique et sécurité réseau
+            </strong>
+          </p>
+
+          <p>
+            Mon stage portait sur l'étude du contrôle
+            d'accès réseau, des mécanismes
+            d'authentification et de la sécurité
+            des réseaux d'entreprise.
+          </p>
+
+          <p>
+            J'ai exploré IEEE 802.1X, RADIUS, FortiNAC,
+            Cisco ISE, FortiGate et les VLAN,
+            tout en observant des activités encadrées
+            liées au déploiement système, au Wi-Fi et au VPN.
+          </p>
+
+          <h4>Ce que j'ai appris</h4>
+
+          <p>
+            Le rôle de l'authentification, de l'autorisation,
+            de la segmentation réseau et des politiques
+            d'accès dans la protection des systèmes
+            d'information.
+          </p>
+
+          <a href="experience.html#wafasalaf"
+             class="text-link">
+            Découvrir mon stage ↗
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">05 / PROFESSIONAL VISION</p>
+
+      <h2>
+        Developing expertise.
+        <span class="blue">Creating meaningful solutions.</span>
+      </h2>
+
+      <p class="lead">
+        My ambition is to become a skilled and adaptable
+        software professional capable of transforming
+        complex technical challenges into reliable,
+        maintainable and user-focused solutions.
+      </p>
+
+      <p class="section-description">
+        I aim to strengthen my expertise in software
+        engineering while developing a broader
+        understanding of application architecture,
+        databases and secure information systems.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-number">01 / BUILD</span>
+
+          <h3>Technical Excellence</h3>
+
+          <p>
+            Develop stronger programming foundations,
+            improve code quality and deepen my knowledge
+            of modern software development practices.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / CONTRIBUTE</span>
+
+          <h3>Collaborative Innovation</h3>
+
+          <p>
+            Contribute to meaningful projects,
+            exchange ideas with others and apply
+            technical knowledge to practical challenges.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / EVOLVE</span>
+
+          <h3>Continuous Development</h3>
+
+          <p>
+            Remain curious, adaptable and committed
+            to learning in a constantly evolving
+            technological environment.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">05 / VISION PROFESSIONNELLE</p>
+
+      <h2>
+        Développer mon expertise.
+        <span class="blue">Créer des solutions utiles.</span>
+      </h2>
+
+      <p class="lead">
+        Mon ambition est de devenir une professionnelle
+        de l'informatique compétente et adaptable,
+        capable de transformer des défis techniques
+        complexes en solutions fiables, maintenables
+        et centrées sur les utilisateurs.
+      </p>
+
+      <p class="section-description">
+        Je souhaite approfondir mes connaissances
+        en ingénierie logicielle tout en développant
+        une vision globale de l'architecture applicative,
+        des bases de données et de la sécurité informatique.
+      </p>
+
+      <div class="grid">
+
+        <article class="card">
+
+          <span class="card-number">01 / CONSTRUIRE</span>
+
+          <h3>Excellence technique</h3>
+
+          <p>
+            Renforcer mes bases en programmation,
+            améliorer la qualité de mon code et approfondir
+            les méthodes modernes de développement logiciel.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">02 / CONTRIBUER</span>
+
+          <h3>Innovation collaborative</h3>
+
+          <p>
+            Participer à des projets utiles, partager
+            des idées et appliquer mes connaissances
+            à des problématiques concrètes.
+          </p>
+
+        </article>
+
+        <article class="card">
+
+          <span class="card-number">03 / ÉVOLUER</span>
+
+          <h3>Développement continu</h3>
+
+          <p>
+            Rester curieuse, adaptable et engagée
+            dans l'apprentissage au sein d'un
+            environnement technologique en constante évolution.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section alt" id="languages">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">06 / LANGUAGES &amp; COMMUNICATION</p>
+
+      <h2>
+        Connecting
+        <span class="blue">across cultures.</span>
+      </h2>
+
+      <p class="section-description">
+        My multilingual background allows me to communicate
+        across different cultures and adapt to international
+        academic and professional environments.
+      </p>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">06 / LANGUES ET COMMUNICATION</p>
+
+      <h2>
+        Communiquer
+        <span class="blue">à travers les cultures.</span>
+      </h2>
+
+      <p class="section-description">
+        Mon parcours multilingue me permet de communiquer
+        dans différentes cultures et de m'adapter
+        aux environnements académiques et professionnels
+        internationaux.
+      </p>
+
+    </div>
+
+    <div class="about-languages">
+
+      <article class="about-language-card">
+
+        <div class="about-language-heading">
+
+          <span class="about-language-symbol">ع</span>
+
+          <div>
+
+            <h3 data-lang="en">Arabic</h3>
+            <h3 data-lang="fr" hidden>Arabe</h3>
+
+            <small lang="ar">العربية</small>
+
+          </div>
+
+        </div>
+
+        <span class="about-level" data-lang="en">
+          NATIVE LANGUAGE
+        </span>
+
+        <span class="about-level" data-lang="fr" hidden>
+          LANGUE MATERNELLE
+        </span>
+
+        <p data-lang="en">
+          My native language, spoken naturally and
+          confidently in everyday communication.
+          An essential part of my cultural identity.
+        </p>
+
+        <p data-lang="fr" hidden>
+          Ma langue maternelle, que je parle naturellement
+          et avec aisance au quotidien. Elle constitue
+          une partie essentielle de mon identité culturelle.
+        </p>
+
+      </article>
+
+      <article class="about-language-card">
+
+        <div class="about-language-heading">
+
+          <span class="about-language-symbol">FR</span>
+
+          <div>
+
+            <h3 data-lang="en">French</h3>
+            <h3 data-lang="fr" hidden>Français</h3>
+
+            <small>Français</small>
+
+          </div>
+
+        </div>
+
+        <span class="about-level" data-lang="en">
+          FLUENT
+        </span>
+
+        <span class="about-level" data-lang="fr" hidden>
+          COURANT
+        </span>
+
+        <p data-lang="en">
+          Fluent communication in academic,
+          professional and everyday environments,
+          including discussions and presentations.
+        </p>
+
+        <p data-lang="fr" hidden>
+          Communication fluide dans les contextes
+          académiques, professionnels et quotidiens,
+          notamment lors des échanges et présentations.
+        </p>
+
+      </article>
+      <article class="about-language-card">
+
+        <div class="about-language-heading">
+
+          <span class="about-language-symbol">EN</span>
+
+          <div>
+
+            <h3 data-lang="en">English</h3>
+            <h3 data-lang="fr" hidden>Anglais</h3>
+
+            <small>English</small>
+
+          </div>
+
+        </div>
+
+        <span class="about-level">
+          B2 · EF SET
+        </span>
+
+        <p data-lang="en">
+          Upper-intermediate proficiency assessed
+          through the EF SET test. Comfortable with
+          technical documentation, academic content
+          and international communication.
+        </p>
+
+        <p data-lang="fr" hidden>
+          Niveau intermédiaire supérieur évalué
+          par le test EF SET. À l'aise avec
+          la documentation technique, les contenus
+          académiques et la communication internationale.
+        </p>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section">
+
+  <div class="container">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">07 / BEYOND THE CLASSROOM</p>
+
+      <h2>
+        More than
+        <span class="blue">code.</span>
+      </h2>
+
+      <p class="section-description">
+        Beyond computer science, I enjoy activities
+        that encourage creativity, discipline,
+        teamwork and openness to new experiences.
+      </p>
+
+      <div class="hobby-list">
+
+        <span>Basketball</span>
+        <span>Swimming</span>
+        <span>Cooking</span>
+        <span>Music</span>
+        <span>Traveling</span>
+        <span>Video Games</span>
+
+      </div>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">07 / CENTRES D'INTÉRÊT</p>
+
+      <h2>
+        Bien plus
+        <span class="blue">que du code.</span>
+      </h2>
+
+      <p class="section-description">
+        En dehors de l'informatique, j'apprécie
+        les activités qui favorisent la créativité,
+        la discipline, l'esprit d'équipe
+        et l'ouverture à de nouvelles expériences.
+      </p>
+
+      <div class="hobby-list">
+
+        <span>Basket-ball</span>
+        <span>Natation</span>
+        <span>Cuisine</span>
+        <span>Musique</span>
+        <span>Voyages</span>
+        <span>Jeux vidéo</span>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+<section class="section alt">
+
+  <div class="container cta-panel">
+
+    <div data-lang="en">
+
+      <p class="eyebrow">LET'S CONNECT</p>
+
+      <h2>
+        Open to new ideas
+        <span class="blue">and opportunities.</span>
+      </h2>
+
+      <p>
+        Interested in my projects, academic journey
+        or technical interests? I would be happy
+        to connect and exchange ideas.
+      </p>
+
+      <a href="contact.html" class="btn primary">
+        Contact me →
+      </a>
+
+    </div>
+
+    <div data-lang="fr" hidden>
+
+      <p class="eyebrow">RESTONS EN CONTACT</p>
+
+      <h2>
+        Ouverte aux nouvelles idées
+        <span class="blue">et opportunités.</span>
+      </h2>
+
+      <p>
+        Vous souhaitez échanger au sujet de mes projets,
+        de mon parcours académique ou de mes intérêts
+        techniques ? N'hésitez pas à me contacter.
+      </p>
+
+      <a href="contact.html" class="btn primary">
+        Me contacter →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+<footer class="footer">
+
+  <div class="container footer-inner">
+
+    <small data-lang="en">
+      Computer Science · UIC Morocco · Epitech Exchange
+    </small>
+
+    <small data-lang="fr" hidden>
+      Informatique · UIC Maroc · Échange Epitech
+    </small>
+
+    <small>
+      © 2026 Wissal Aboulkheri
+    </small>
+
+  </div>
+
+</footer>
+
+<a href="#top"
+   class="back-to-top"
+   aria-label="Back to top">
+  ↑
+</a>
+
+</body>
+</html>
+

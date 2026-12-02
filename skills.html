@@ -1,0 +1,1737 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description"
+        content="Explore Wissal Aboulkheri's technical skills in C++, Java, Python, web development, SQL, software engineering, Linux, computer networks and cybersecurity.">
+
+  <title>Technical Skills &amp; Programming | Wissal Aboulkheri</title>
+
+  <link rel="canonical" href="https://wissal-aboulkheri.vercel.app/skills.html">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    [hidden] {
+      display: none !important;
+    }
+
+    .skills-accent {
+      color: #b9a6f5;
+    }
+
+    .skills-intro {
+      padding: 80px 0 55px;
+    }
+
+    .skills-intro h1 {
+      font-size: clamp(2.5rem, 5vw, 4.5rem);
+      line-height: 1.15;
+      margin: 15px 0 25px;
+    }
+
+    .skills-intro p {
+      max-width: 790px;
+      line-height: 1.8;
+    }
+
+    .skills-section {
+      padding: 65px 0;
+    }
+
+    .skills-section h2 {
+      margin: 12px 0 20px;
+    }
+
+    .skills-section-description {
+      max-width: 760px;
+      margin-bottom: 30px;
+      line-height: 1.8;
+    }
+    .logo .profile-photo {
+      display: block;
+      width: 52px;
+      height: 52px;
+      min-width: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center 30%;
+      border: 2px solid #b9a6f5;
+      flex-shrink: 0;
+    }
+    .skills-highlights {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 40px;
+    }
+
+    .skills-highlight {
+      padding: 25px 20px;
+      background: var(--panel, transparent);
+      border: 1px solid var(--line, #41445d);
+      border-radius: 15px;
+      text-align: center;
+    }
+
+    .skills-highlight strong {
+      display: block;
+      color: #b9a6f5;
+      font-size: clamp(1.7rem, 3vw, 2.4rem);
+      margin-bottom: 8px;
+    }
+
+    .skills-highlight span {
+      display: block;
+      color: var(--muted, inherit);
+      font-size: 0.9rem;
+    }
+    .programming-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 17px;
+      margin-top: 30px;
+    }
+
+    .programming-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 10px;
+      min-height: 140px;
+      padding: 23px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 15px;
+      background: var(--panel, transparent);
+      transition: transform 0.25s ease,
+                  border-color 0.25s ease;
+    }
+
+    .programming-card:hover {
+      transform: translateY(-5px);
+      border-color: #b9a6f5;
+    }
+
+    .programming-card strong {
+      color: var(--text, inherit);
+      font-size: clamp(1.2rem, 2vw, 1.7rem);
+      font-weight: 700;
+    }
+
+    .programming-card span {
+      color: var(--muted, inherit);
+      font-size: 0.83rem;
+    }
+
+    .programming-card .code-icon {
+      color: #b9a6f5;
+      font-family: monospace;
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+    .technology-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .technology-card {
+      padding: 30px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 17px;
+      background: var(--panel, transparent);
+    }
+
+    .technology-number {
+      display: block;
+      color: #b9a6f5;
+      font-family: monospace;
+      font-size: 0.85rem;
+      margin-bottom: 18px;
+    }
+
+    .technology-card h3 {
+      font-size: 1.25rem;
+      margin: 0 0 15px;
+    }
+
+    .technology-card p {
+      font-size: 0.94rem;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+    .skills-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 18px;
+    }
+
+    .skills-tag {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 13px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 30px;
+      background: var(--panel2, transparent);
+      color: var(--text, inherit);
+      font-size: 0.82rem;
+      line-height: 1.4;
+    }
+
+    .skills-tag.featured {
+      border-color: rgba(185, 166, 245, 0.55);
+      color: #b9a6f5;
+    }
+    .experience-skills {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .experience-skill-card {
+      padding: 30px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 17px;
+      background: var(--panel, transparent);
+    }
+
+    .experience-skill-card h3 {
+      margin: 0 0 15px;
+    }
+
+    .experience-skill-card p {
+      line-height: 1.8;
+    }
+
+    .experience-skill-card a {
+      display: inline-block;
+      margin-top: 18px;
+      color: #b9a6f5;
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .experience-skill-card a:hover {
+      text-decoration: underline;
+    }
+    .practice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-top: 30px;
+    }
+
+    .practice-card {
+      display: flex;
+      flex-direction: column;
+      padding: 28px;
+      background: var(--panel, transparent);
+      border: 1px solid var(--line, #41445d);
+      border-radius: 16px;
+      transition: transform 0.25s ease,
+                  border-color 0.25s ease;
+    }
+
+    .practice-card:hover {
+      transform: translateY(-4px);
+      border-color: #b9a6f5;
+    }
+
+    .practice-label {
+      color: #b9a6f5;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 12px;
+    }
+
+    .practice-card h3 {
+      margin: 0 0 15px;
+    }
+
+    .practice-card p {
+      flex: 1;
+      line-height: 1.75;
+      margin-bottom: 18px;
+    }
+
+    .practice-card a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #b9a6f5;
+      font-size: 0.9rem;
+      font-weight: 600;
+      text-decoration: none;
+      margin-top: 20px;
+    }
+
+    .practice-card a:hover {
+      text-decoration: underline;
+    }
+    .spoken-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .spoken-card {
+      padding: 28px;
+      background: var(--panel, transparent);
+      border: 1px solid var(--line, #41445d);
+      border-radius: 16px;
+    }
+
+    .spoken-symbol {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 55px;
+      height: 55px;
+      margin-bottom: 20px;
+      border: 1px solid rgba(185, 166, 245, 0.5);
+      border-radius: 13px;
+      background: rgba(185, 166, 245, 0.1);
+      color: #b9a6f5;
+      font-weight: 700;
+      font-size: 1.25rem;
+    }
+
+    .spoken-card h3 {
+      margin: 0 0 10px;
+    }
+
+    .spoken-level {
+      display: inline-block;
+      padding: 5px 11px;
+      margin-bottom: 17px;
+      border-radius: 25px;
+      color: #b9a6f5;
+      background: rgba(185, 166, 245, 0.1);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .spoken-card p {
+      line-height: 1.75;
+      margin: 0;
+      font-size: 0.92rem;
+    }
+    .strengths-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 28px;
+    }
+
+    .strength-card {
+      padding: 25px;
+      border: 1px solid var(--line, #41445d);
+      border-radius: 14px;
+      background: var(--panel, transparent);
+    }
+
+    .strength-card h3 {
+      font-size: 1.05rem;
+      margin: 0 0 12px;
+    }
+
+    .strength-card p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      margin: 0;
+    }
+    .skills-final {
+      padding: 65px 0 90px;
+    }
+
+    .skills-final h2 {
+      margin: 12px 0 20px;
+    }
+
+    .skills-final p {
+      max-width: 760px;
+      line-height: 1.8;
+    }
+
+    .skills-final .actions {
+      margin-top: 25px;
+    }
+    @media (max-width: 950px) {
+      .programming-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .spoken-grid,
+      .strengths-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 700px) {
+      .technology-grid,
+      .experience-skills,
+      .practice-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 610px) {
+      .logo .profile-photo {
+        width: 43px;
+        height: 43px;
+        min-width: 43px;
+      }
+
+      .skills-intro {
+        padding: 45px 0 35px;
+      }
+
+      .skills-section,
+      .skills-final {
+        padding: 45px 0;
+      }
+
+      .skills-highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .programming-grid,
+      .spoken-grid,
+      .strengths-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .programming-card {
+        min-height: 110px;
+      }
+
+      .technology-card,
+      .experience-skill-card,
+      .practice-card,
+      .spoken-card {
+        padding: 23px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .programming-card,
+      .practice-card {
+        transition: none;
+      }
+    }
+
+  </style>
+</head>
+
+<body id="top">
+  <header class="header">
+    <div class="container nav">
+
+      <a href="index.html" class="logo">
+
+        <img
+          src="./wissal-professional-photo-2.png"
+          alt="Wissal Aboulkheri"
+          class="profile-photo"
+          width="52"
+          height="52">
+
+        <span class="logo-text">
+          <strong>Wissal Aboulkheri</strong>
+
+          <small data-lang="en">
+            Computer Science Student
+          </small>
+
+          <small data-lang="fr" hidden>
+            Étudiante en informatique
+          </small>
+        </span>
+      </a>
+      <nav class="links"
+           data-lang="en"
+           aria-label="Main navigation">
+
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="experience.html">Experience</a>
+        <a href="skills.html" aria-current="page">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <nav class="links"
+           data-lang="fr"
+           aria-label="Navigation principale"
+           hidden>
+
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="projects.html">Projets</a>
+        <a href="experience.html">Expérience</a>
+        <a href="skills.html" aria-current="page">Compétences</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+
+        <select id="language"
+                aria-label="Language / Langue">
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+        </select>
+
+        <button id="theme-toggle"
+                type="button"
+                aria-label="Switch dark and light mode">
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+
+  <main>
+    <section class="skills-intro">
+      <div class="container">
+
+        <div data-lang="en">
+
+          <p class="eyebrow">
+            MY TECHNICAL TOOLKIT
+          </p>
+
+          <h1>
+            Skills &
+            <span class="skills-accent">knowledge.</span>
+          </h1>
+
+          <p class="lead">
+            Technologies I have learned, explored
+            and practiced through computer science
+            coursework, personal projects, teamwork
+            and professional internships.
+          </p>
+
+          <p>
+            I enjoy understanding how different technologies
+            work together, from programming and web development
+            to databases, operating systems and cybersecurity.
+          </p>
+
+        </div>
+
+        <div data-lang="fr" hidden>
+
+          <p class="eyebrow">
+            MES COMPÉTENCES TECHNIQUES
+          </p>
+
+          <h1>
+            Compétences &
+            <span class="skills-accent">connaissances.</span>
+          </h1>
+
+          <p class="lead">
+            Les technologies que j'ai apprises,
+            découvertes et pratiquées grâce à mes cours
+            d'informatique, mes projets personnels,
+            mes travaux en équipe et mes stages.
+          </p>
+
+          <p>
+            J'aime comprendre comment les différentes
+            technologies fonctionnent ensemble,
+            de la programmation et du développement web
+            aux bases de données, aux systèmes d'exploitation
+            et à la cybersécurité.
+          </p>
+
+        </div>
+
+        <div class="skills-highlights">
+
+          <div class="skills-highlight">
+            <strong>07</strong>
+
+            <span data-lang="en">
+              Programming languages studied
+            </span>
+
+            <span data-lang="fr" hidden>
+              Langages de programmation étudiés
+            </span>
+          </div>
+
+          <div class="skills-highlight">
+            <strong>03</strong>
+
+            <span data-lang="en">
+              Spoken languages
+            </span>
+
+            <span data-lang="fr" hidden>
+              Langues parlées
+            </span>
+          </div>
+
+          <div class="skills-highlight">
+            <strong>02</strong>
+
+            <span data-lang="en">
+              Professional internships
+            </span>
+
+            <span data-lang="fr" hidden>
+              Stages professionnels
+            </span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section" id="programming">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">01 / PROGRAMMING</p>
+
+          <h2>
+            Programming
+            <span class="skills-accent">languages.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Languages I have studied or used in coursework,
+            exercises and projects. I continue to develop
+            my understanding through regular practice.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden">
+          <p class="eyebrow">01 / PROGRAMMATION</p>
+
+          <h2>
+            Langages de
+            <span class="skills-accent">programmation.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Des langages que j'ai étudiés ou utilisés
+            pendant mes cours, exercices et projets.
+            Je continue à progresser grâce à la pratique.
+          </p>
+        </div>
+
+        <div class="programming-grid">
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>C</strong>
+            <span data-lang="en">Programming fundamentals</span>
+            <span data-lang="fr" hidden>Fondamentaux de programmation</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>C++</strong>
+            <span data-lang="en">Object-oriented programming</span>
+            <span data-lang="fr" hidden>Programmation orientée objet</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>Java</strong>
+            <span data-lang="en">Software development</span>
+            <span data-lang="fr" hidden>Développement logiciel</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>Python</strong>
+            <span data-lang="en">Programming &amp; exercises</span>
+            <span data-lang="fr" hidden>Programmation et exercices</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>PHP</strong>
+            <span data-lang="en">Server-side web development</span>
+            <span data-lang="fr" hidden>Développement web côté serveur</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>JavaScript</strong>
+            <span data-lang="en">Web interactivity</span>
+            <span data-lang="fr" hidden>Interactivité web</span>
+          </div>
+
+          <div class="programming-card">
+            <span class="code-icon">&lt;/&gt;</span>
+            <strong>Elixir</strong>
+            <span data-lang="en">Back-end concepts</span>
+            <span data-lang="fr" hidden>Concepts back-end</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section alt" id="technologies">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">
+            02 / TECHNOLOGIES &amp; TOOLS
+          </p>
+
+          <h2>
+            My technical
+            <span class="skills-accent">toolkit.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Beyond programming languages, I have explored
+            web technologies, frameworks, databases,
+            development tools and software modeling.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">
+            02 / TECHNOLOGIES ET OUTILS
+          </p>
+
+          <h2>
+            Mes outils
+            <span class="skills-accent">techniques.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Au-delà des langages de programmation,
+            j'ai découvert des technologies web,
+            des frameworks, des bases de données,
+            des outils de développement et la modélisation logicielle.
+          </p>
+        </div>
+
+        <div class="technology-grid">
+          <article class="technology-card">
+
+            <span class="technology-number">
+              01 / FRONT-END
+            </span>
+
+            <h3 data-lang="en">
+              Front-end development
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Développement front-end
+            </h3>
+
+            <p data-lang="en">
+              Building and styling web interfaces,
+              organizing page content, creating responsive
+              layouts and adding interactive behavior.
+              I have also explored Vue.js through team projects.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Création et mise en forme d'interfaces web,
+              organisation du contenu, adaptation aux écrans
+              et ajout d'interactivité. J'ai également
+              découvert Vue.js à travers des projets d'équipe.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">HTML5</span>
+              <span class="skills-tag featured">CSS3</span>
+              <span class="skills-tag featured">JavaScript</span>
+              <span class="skills-tag">Vue.js</span>
+              <span class="skills-tag">Responsive Design</span>
+            </div>
+
+          </article>
+          <article class="technology-card">
+
+            <span class="technology-number">
+              02 / BACK-END
+            </span>
+
+            <h3 data-lang="en">
+              Back-end technologies
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Technologies back-end
+            </h3>
+
+            <p data-lang="en">
+              Exploring server-side development,
+              APIs, application structure and the connection
+              between the front end and back end,
+              including technologies used in team projects.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Découverte du développement côté serveur,
+              des API, de la structure des applications
+              et de la communication entre le front-end
+              et le back-end, notamment à travers des projets d'équipe.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">PHP</span>
+              <span class="skills-tag">Elixir</span>
+              <span class="skills-tag">Phoenix</span>
+              <span class="skills-tag">REST API</span>
+              <span class="skills-tag">Client / Server</span>
+            </div>
+
+          </article>
+          <article class="technology-card">
+
+            <span class="technology-number">
+              03 / DATA
+            </span>
+
+            <h3 data-lang="en">
+              Databases &amp; data modeling
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Bases de données et modélisation
+            </h3>
+
+            <p data-lang="en">
+              Studying relational database concepts,
+              SQL queries, data organization
+              and database structures.
+              I have also explored database technologies
+              referenced in my academic and team projects.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Étude des bases de données relationnelles,
+              des requêtes SQL, de l'organisation
+              des données et de la structure des bases.
+              J'ai aussi découvert des technologies
+              utilisées dans mes projets académiques et d'équipe.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">SQL</span>
+              <span class="skills-tag">PostgreSQL</span>
+              <span class="skills-tag">MySQL</span>
+              <span class="skills-tag">DBMS / SGBD</span>
+              <span class="skills-tag">Relational Databases</span>
+            </div>
+
+          </article>
+          <article class="technology-card">
+
+            <span class="technology-number">
+              04 / DEVELOPMENT
+            </span>
+
+            <h3 data-lang="en">
+              Development tools &amp; methods
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Outils et méthodes de développement
+            </h3>
+
+            <p data-lang="en">
+              Using development environments,
+              organizing code, working with repositories,
+              understanding software requirements
+              and representing systems through UML diagrams.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Utilisation d'environnements de développement,
+              organisation du code, travail avec des dépôts,
+              compréhension des besoins logiciels
+              et représentation des systèmes avec UML.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">Git</span>
+              <span class="skills-tag featured">GitHub</span>
+              <span class="skills-tag">VS Code</span>
+              <span class="skills-tag">UML</span>
+              <span class="skills-tag">Debugging</span>
+              <span class="skills-tag">Problem-Solving</span>
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section" id="systems">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">
+            03 / SYSTEMS &amp; CYBERSECURITY
+          </p>
+
+          <h2>
+            Understanding
+            <span class="skills-accent">IT infrastructure.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            My studies and internships introduced me
+            to computer systems, networking,
+            enterprise security and professional IT operations.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">
+            03 / SYSTÈMES ET CYBERSÉCURITÉ
+          </p>
+
+          <h2>
+            Comprendre les
+            <span class="skills-accent">infrastructures IT.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Mes études et mes stages m'ont permis
+            de découvrir les systèmes informatiques,
+            les réseaux, la sécurité d'entreprise
+            et les opérations informatiques professionnelles.
+          </p>
+        </div>
+
+        <div class="experience-skills">
+          <article class="experience-skill-card">
+
+            <span class="technology-number">
+              01 / SYSTEMS
+            </span>
+
+            <h3 data-lang="en">
+              Operating systems &amp; networks
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Systèmes d'exploitation et réseaux
+            </h3>
+
+            <p data-lang="en">
+              Foundations in Linux/Unix,
+              operating systems, client/server architecture,
+              networking concepts and how computer
+              systems communicate.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Bases en Linux/Unix,
+              systèmes d'exploitation, architecture
+              client/serveur, réseaux informatiques
+              et communication entre systèmes.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">Linux / Unix</span>
+              <span class="skills-tag">Operating Systems</span>
+              <span class="skills-tag">Networking</span>
+              <span class="skills-tag">Client / Server</span>
+              <span class="skills-tag">IT Systems</span>
+            </div>
+
+          </article>
+          <article class="experience-skill-card">
+
+            <span class="technology-number">
+              02 / CYBERSECURITY
+            </span>
+
+            <h3 data-lang="en">
+              Network access &amp; security
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Contrôle d'accès et sécurité réseau
+            </h3>
+
+            <p data-lang="en">
+              During my Wafasalaf internship,
+              I studied Network Access Control,
+              authentication, network segmentation
+              and enterprise security solutions.
+              These are technologies I explored
+              during my internship, rather than tools
+              I claim to have mastered.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Lors de mon stage chez Wafasalaf,
+              j'ai étudié le contrôle d'accès réseau,
+              l'authentification, la segmentation
+              et les solutions de sécurité d'entreprise.
+              Il s'agit de technologies découvertes
+              pendant mon stage, et non d'outils
+              que je prétends maîtriser.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">NAC</span>
+              <span class="skills-tag">IEEE 802.1X</span>
+              <span class="skills-tag">RADIUS</span>
+              <span class="skills-tag">FortiNAC</span>
+              <span class="skills-tag">Cisco ISE</span>
+              <span class="skills-tag">FortiGate</span>
+              <span class="skills-tag">VLAN</span>
+              <span class="skills-tag">VPN</span>
+              <span class="skills-tag">Wi-Fi</span>
+            </div>
+
+            <a href="experience.html#wafasalaf">
+              <span data-lang="en">
+                Read about my Wafasalaf internship ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Découvrir mon stage chez Wafasalaf ↗
+              </span>
+            </a>
+
+          </article>
+          <article class="experience-skill-card">
+
+            <span class="technology-number">
+              03 / INTERFACES
+            </span>
+
+            <h3 data-lang="en">
+              UI design &amp; data visualization
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Design d'interfaces et visualisation
+            </h3>
+
+            <p data-lang="en">
+              My MEYER &amp; MEYER internship introduced me
+              to interface concepts, prototypes,
+              dashboard layouts, information presentation
+              and IT systems in a logistics environment.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Mon stage chez MEYER &amp; MEYER
+              m'a permis de découvrir la conception
+              d'interfaces, les prototypes,
+              les tableaux de bord, la présentation
+              des données et les systèmes informatiques
+              dans le secteur logistique.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">UI Design</span>
+              <span class="skills-tag">UX Principles</span>
+              <span class="skills-tag">Prototyping</span>
+              <span class="skills-tag">Dashboards</span>
+              <span class="skills-tag">Data Visualization</span>
+              <span class="skills-tag">IT Monitoring</span>
+            </div>
+
+            <a href="experience.html#meyer">
+              <span data-lang="en">
+                Read about my MEYER &amp; MEYER internship ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Découvrir mon stage chez MEYER &amp; MEYER ↗
+              </span>
+            </a>
+
+          </article>
+          <article class="experience-skill-card">
+
+            <span class="technology-number">
+              04 / SOFTWARE ENGINEERING
+            </span>
+
+            <h3 data-lang="en">
+              Software analysis &amp; UML
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Analyse logicielle et UML
+            </h3>
+
+            <p data-lang="en">
+              Understanding requirements,
+              organizing system functionality
+              and using UML to describe software
+              structures and interactions,
+              including my academic case study.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Compréhension des besoins,
+              organisation des fonctionnalités
+              et utilisation d'UML pour représenter
+              les structures et interactions logicielles,
+              notamment dans mon étude de cas académique.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag featured">UML</span>
+              <span class="skills-tag">System Modeling</span>
+              <span class="skills-tag">Requirements</span>
+              <span class="skills-tag">Software Analysis</span>
+            </div>
+
+            <a href="projects.html#uml">
+              <span data-lang="en">
+                Explore my UML project ↗
+              </span>
+
+              <span data-lang="fr" hidden>
+                Voir mon projet UML ↗
+              </span>
+            </a>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section alt" id="practice">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">
+            04 / LEARNING BY DOING
+          </p>
+
+          <h2>
+            Skills in
+            <span class="skills-accent">real projects.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            I develop my knowledge by applying technologies
+            in individual work, team projects and practical exercises.
+            Here are examples from my GitHub and portfolio.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">
+            04 / APPRENDRE PAR LA PRATIQUE
+          </p>
+
+          <h2>
+            Mes compétences
+            <span class="skills-accent">en pratique.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Je développe mes connaissances en appliquant
+            les technologies dans mes travaux personnels,
+            mes projets en équipe et mes exercices.
+            Voici quelques exemples de mon GitHub et portfolio.
+          </p>
+        </div>
+
+        <div class="practice-grid">
+          <article class="practice-card">
+
+            <span class="practice-label">
+              C++ / GAME DEVELOPMENT
+            </span>
+
+            <h3>Chrono Duel Arena</h3>
+
+            <p data-lang="en">
+              A C++ game project that helped me
+              practice program organization,
+              game logic, debugging and collaboration.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Un projet de jeu en C++ qui m'a permis
+              de pratiquer l'organisation du code,
+              la logique de jeu, le débogage
+              et la collaboration.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">C++</span>
+              <span class="skills-tag">Game Logic</span>
+              <span class="skills-tag">Teamwork</span>
+            </div>
+
+            <a href="https://github.com/wissal456r/chrono-duel-arena-cpp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <span data-lang="en">View on GitHub ↗</span>
+              <span data-lang="fr" hidden>Voir sur GitHub ↗</span>
+            </a>
+
+          </article>
+          <article class="practice-card">
+
+            <span class="practice-label">
+              FULL-STACK / TEAM PROJECT
+            </span>
+
+            <h3>Time Manager</h3>
+
+            <p data-lang="en">
+              A collaborative application project
+              involving a Vue.js front end and
+              Elixir/Phoenix back-end technologies,
+              with PostgreSQL for data storage.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Un projet d'application collaboratif
+              utilisant Vue.js côté front-end
+              et Elixir/Phoenix côté back-end,
+              avec PostgreSQL pour les données.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">Vue.js</span>
+              <span class="skills-tag">Elixir</span>
+              <span class="skills-tag">Phoenix</span>
+              <span class="skills-tag">PostgreSQL</span>
+            </div>
+
+            <a href="https://github.com/epitech-A-W-Y/time_manager"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <span data-lang="en">View team repository ↗</span>
+              <span data-lang="fr" hidden>Voir le dépôt de l'équipe ↗</span>
+            </a>
+
+          </article>
+          <article class="practice-card">
+
+            <span class="practice-label">
+              PHP / DATABASE CONCEPTS
+            </span>
+
+            <h3>E-commerce PHP</h3>
+
+            <p data-lang="en">
+              An academic team project documented
+              around an e-commerce platform,
+              including PHP, MySQL, user accounts,
+              products, shopping carts and orders.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Un projet académique en équipe
+              documenté autour d'une plateforme
+              e-commerce, avec PHP, MySQL,
+              comptes utilisateurs, produits,
+              paniers et commandes.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">PHP</span>
+              <span class="skills-tag">MySQL</span>
+              <span class="skills-tag">Web Architecture</span>
+            </div>
+
+            <a href="https://github.com/Yasmine12-dev/ecommerce-php"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <span data-lang="en">View project on GitHub ↗</span>
+              <span data-lang="fr" hidden>Voir le projet sur GitHub ↗</span>
+            </a>
+
+          </article>
+          <article class="practice-card">
+
+            <span class="practice-label">
+              PYTHON / PRACTICE
+            </span>
+
+            <h3>Python Bootcamp</h3>
+
+            <p data-lang="en">
+              Python programming exercises
+              that helped me practice algorithms,
+              program structure, logic
+              and problem-solving.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Des exercices de programmation Python
+              qui m'ont permis de pratiquer
+              les algorithmes, la structure du code,
+              la logique et la résolution de problèmes.
+            </p>
+
+            <div class="skills-tags">
+              <span class="skills-tag">Python</span>
+              <span class="skills-tag">Algorithms</span>
+              <span class="skills-tag">Problem-Solving</span>
+            </div>
+
+            <a href="https://github.com/wissal456r/python_bootcamp"
+               target="_blank"
+               rel="noopener noreferrer">
+
+              <span data-lang="en">View on GitHub ↗</span>
+              <span data-lang="fr" hidden>Voir sur GitHub ↗</span>
+            </a>
+
+          </article>
+
+        </div>
+
+        <div class="actions" style="margin-top:30px;">
+
+          <a href="projects.html" class="btn primary">
+            <span data-lang="en">
+              Explore all my projects ↗
+            </span>
+
+            <span data-lang="fr" hidden>
+              Découvrir tous mes projets ↗
+            </span>
+          </a>
+
+          <a href="https://github.com/wissal456r"
+             target="_blank"
+             rel="noopener noreferrer"
+             class="btn secondary">
+
+            <span data-lang="en">
+              Visit my GitHub ↗
+            </span>
+
+            <span data-lang="fr" hidden>
+              Visiter mon GitHub ↗
+            </span>
+          </a>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section" id="languages">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">
+            05 / COMMUNICATION
+          </p>
+
+          <h2>
+            Spoken
+            <span class="skills-accent">languages.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Communicating in different languages
+            helps me connect with people,
+            work in diverse environments
+            and access international learning resources.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">
+            05 / COMMUNICATION
+          </p>
+
+          <h2>
+            Langues
+            <span class="skills-accent">parlées.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            La communication dans plusieurs langues
+            me permet d'échanger avec différentes personnes,
+            de travailler dans des environnements variés
+            et d'accéder à des ressources internationales.
+          </p>
+        </div>
+
+        <div class="spoken-grid">
+          <article class="spoken-card">
+
+            <span class="spoken-symbol">ع</span>
+
+            <h3 data-lang="en">Arabic</h3>
+            <h3 data-lang="fr" hidden>Arabe</h3>
+
+            <span class="spoken-level" data-lang="en">
+              NATIVE LANGUAGE
+            </span>
+
+            <span class="spoken-level" data-lang="fr" hidden>
+              LANGUE MATERNELLE
+            </span>
+
+            <p data-lang="en">
+              My native language, used naturally
+              in everyday, social and cultural
+              communication.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Ma langue maternelle, utilisée
+              naturellement dans les échanges
+              quotidiens, sociaux et culturels.
+            </p>
+
+          </article>
+          <article class="spoken-card">
+
+            <span class="spoken-symbol">FR</span>
+
+            <h3 data-lang="en">French</h3>
+            <h3 data-lang="fr" hidden>Français</h3>
+
+            <span class="spoken-level" data-lang="en">
+              FLUENT
+            </span>
+
+            <span class="spoken-level" data-lang="fr" hidden>
+              COURANT
+            </span>
+
+            <p data-lang="en">
+              Comfortable communicating in French
+              in academic, professional
+              and everyday situations.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Je communique avec aisance
+              en français dans les contextes
+              universitaires, professionnels
+              et quotidiens.
+            </p>
+
+          </article>
+          <article class="spoken-card">
+
+            <span class="spoken-symbol">EN</span>
+
+            <h3 data-lang="en">English</h3>
+            <h3 data-lang="fr" hidden>Anglais</h3>
+
+            <span class="spoken-level">
+              B2 · EF SET
+            </span>
+
+            <p data-lang="en">
+              Upper-intermediate English assessed
+              through EF SET. I use English
+              for studies, technical documentation
+              and international communication.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Anglais de niveau B2 évalué par EF SET.
+              Je l'utilise pour mes études,
+              la documentation technique
+              et les échanges internationaux.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="skills-section alt" id="strengths">
+      <div class="container">
+
+        <div data-lang="en">
+          <p class="eyebrow">
+            06 / PERSONAL STRENGTHS
+          </p>
+
+          <h2>
+            Beyond
+            <span class="skills-accent">technical skills.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Through university work, team projects
+            and internships, I am developing
+            the professional qualities needed
+            to work effectively with others.
+          </p>
+        </div>
+
+        <div data-lang="fr" hidden>
+          <p class="eyebrow">
+            06 / QUALITÉS PERSONNELLES
+          </p>
+
+          <h2>
+            Au-delà
+            <span class="skills-accent">de la technique.</span>
+          </h2>
+
+          <p class="skills-section-description">
+            Grâce à mes études, mes projets d'équipe
+            et mes stages, je développe des qualités
+            professionnelles essentielles
+            pour collaborer efficacement.
+          </p>
+        </div>
+
+        <div class="strengths-grid">
+          <article class="strength-card">
+
+            <h3 data-lang="en">Teamwork</h3>
+            <h3 data-lang="fr" hidden>Travail en équipe</h3>
+
+            <p data-lang="en">
+              Sharing ideas, collaborating
+              and learning from others.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Partager des idées, collaborer
+              et apprendre des autres.
+            </p>
+
+          </article>
+          <article class="strength-card">
+
+            <h3 data-lang="en">Communication</h3>
+            <h3 data-lang="fr" hidden>Communication</h3>
+
+            <p data-lang="en">
+              Explaining ideas clearly,
+              asking questions and listening.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Expliquer clairement mes idées,
+              poser des questions et écouter.
+            </p>
+
+          </article>
+          <article class="strength-card">
+
+            <h3 data-lang="en">Problem-solving</h3>
+            <h3 data-lang="fr" hidden>Résolution de problèmes</h3>
+
+            <p data-lang="en">
+              Analyzing challenges and working
+              toward practical solutions.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Analyser les difficultés et rechercher
+              des solutions adaptées.
+            </p>
+
+          </article>
+          <article class="strength-card">
+
+            <h3 data-lang="en">Adaptability</h3>
+            <h3 data-lang="fr" hidden>Adaptabilité</h3>
+
+            <p data-lang="en">
+              Discovering new technologies
+              and adapting to new environments.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Découvrir de nouvelles technologies
+              et m'adapter à différents environnements.
+            </p>
+
+          </article>
+          <article class="strength-card">
+
+            <h3 data-lang="en">Analytical thinking</h3>
+            <h3 data-lang="fr" hidden>Esprit d'analyse</h3>
+
+            <p data-lang="en">
+              Breaking down complex topics
+              and understanding technical systems.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Décomposer des sujets complexes
+              et comprendre les systèmes techniques.
+            </p>
+
+          </article>
+          <article class="strength-card">
+
+            <h3 data-lang="en">
+              Organization &amp; time management
+            </h3>
+
+            <h3 data-lang="fr" hidden>
+              Organisation et gestion du temps
+            </h3>
+
+            <p data-lang="en">
+              Planning work, organizing tasks
+              and managing responsibilities.
+            </p>
+
+            <p data-lang="fr" hidden>
+              Planifier le travail, organiser
+              les tâches et gérer les responsabilités.
+            </p>
+
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <section class="skills-final">
+      <div class="container cta-panel">
+
+        <div data-lang="en">
+
+          <p class="eyebrow">
+            ALWAYS LEARNING
+          </p>
+
+          <h2>
+            Building skills.
+            <span class="skills-accent">
+              Creating possibilities.
+            </span>
+          </h2>
+
+          <p>
+            Computer science is a field where there is
+            always something new to discover.
+            I am motivated to keep improving
+            my programming knowledge,
+            expand my practical experience
+            and contribute to meaningful projects.
+          </p>
+
+          <div class="actions">
+
+            <a href="projects.html" class="btn primary">
+              View my projects ↗
+            </a>
+
+            <a href="experience.html" class="btn secondary">
+              My experience ↗
+            </a>
+
+            <a href="contact.html" class="btn secondary">
+              Contact me ↗
+            </a>
+
+          </div>
+
+        </div>
+
+        <div data-lang="fr" hidden>
+
+          <p class="eyebrow">
+            TOUJOURS APPRENDRE
+          </p>
+
+          <h2>
+            Développer mes compétences.
+            <span class="skills-accent">
+              Créer des opportunités.
+            </span>
+          </h2>
+
+          <p>
+            L'informatique est un domaine
+            dans lequel il y a toujours
+            quelque chose de nouveau à découvrir.
+            Je souhaite continuer à progresser
+            en programmation, enrichir mon expérience
+            pratique et contribuer à des projets utiles.
+          </p>
+
+          <div class="actions">
+
+            <a href="projects.html" class="btn primary">
+              Voir mes projets ↗
+            </a>
+
+            <a href="experience.html" class="btn secondary">
+              Mon expérience ↗
+            </a>
+
+            <a href="contact.html" class="btn secondary">
+              Me contacter ↗
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <div class="container footer-inner">
+
+      <small>
+        © 2026 Wissal Aboulkheri
+      </small>
+
+      <small data-lang="en">
+        Computer Science · UIC Morocco · Epitech
+      </small>
+
+      <small data-lang="fr" hidden>
+        Informatique · UIC Maroc · Epitech
+      </small>
+
+      <a href="https://github.com/wissal456r"
+         target="_blank"
+         rel="noopener noreferrer">
+        GitHub ↗
+      </a>
+
+    </div>
+  </footer>
+
+  <a href="#top"
+     class="back-to-top"
+     aria-label="Back to top">
+    ↑
+  </a>
+
+</body>
+</html>
